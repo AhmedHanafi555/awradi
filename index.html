@@ -232,6 +232,13 @@ body.light .bottombar.bar-pages{background:rgba(247,243,233,.98)}
   background:rgba(10,27,43,.9);color:var(--gold-2);font-size:1rem;cursor:pointer;font-family:inherit}
 .zoomhint{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom));left:0;right:0;text-align:center;
   color:var(--muted);font-size:.74rem;pointer-events:none}
+
+/* ---------- reminder interval chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips .chip{display:inline-block;margin:0;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.03);
+  border:1px solid var(--gold-line);color:var(--muted);font-family:inherit;font-size:.85rem;cursor:pointer;line-height:1.2}
+.chips .chip.on{background:linear-gradient(180deg,#E4C77E,#C8A24A);color:#0B1B2B;border-color:transparent;font-weight:600}
+body.light .chips .chip.on{color:#20180A}
 </style>
 </head>
 <body>
@@ -301,6 +308,95 @@ const now = () => Date.now();
 let S = { prog: {}, set: { fs: 1, theme: 'dark' }, rem: [], fired: {} };
 try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch (e) { }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } }
+/* reminder / notification defaults (kept in localStorage with the rest of S) */
+const ADH_DEFAULT = [
+  { id: 'sabah', label: 'أذكار الصباح', go: '#/adhkar/sabah', time: '05:30', on: true },
+  { id: 'masaa', label: 'أذكار المساء', go: '#/adhkar/sabah', time: '16:00', on: true },
+  { id: 'nawm', label: 'أذكار النوم', go: '#/adhkar/nawm', time: '22:00', on: true },
+  { id: 'salah', label: 'أذكار بعد الصلاة', go: '#/adhkar/salah', time: '', on: false }
+];
+if (S.every == null) S.every = 30;
+if (!S.remMode) S.remMode = 'every';
+if (!Array.isArray(S.adhtimes) || !S.adhtimes.length) S.adhtimes = JSON.parse(JSON.stringify(ADH_DEFAULT));
+if (S.nfIdx == null) S.nfIdx = 0;
+if (S.lastRem == null) { S.lastRem = now(); }
+save();
+
+/* ---------- notifications ---------- */
+const NF = {
+  supported() { return ('Notification' in window) && ('serviceWorker' in navigator); },
+  perm() { return ('Notification' in window) ? Notification.permission : 'unsupported'; },
+  /* must be called from a tap: browsers refuse a permission prompt that was not asked for by the user */
+  async ask() {
+    if (!('Notification' in window)) return 'unsupported';
+    try { return await Notification.requestPermission(); } catch (e) { return 'error'; }
+  },
+  async reg() {
+    if (!('serviceWorker' in navigator)) return null;
+    try { return await navigator.serviceWorker.ready; } catch (e) { return null; }
+  },
+  async show(o) {
+    if (NF.perm() !== 'granted') return false;
+    const reg = await NF.reg();
+    if (!reg || !reg.showNotification) return false;
+    try {
+      await reg.showNotification(o.title || 'أورادي', {
+        body: o.body || '', dir: 'rtl', lang: 'ar',
+        icon: './icon-192.png', badge: './icon-192.png',
+        tag: o.tag || 'awradi', renotify: !!o.renotify,
+        requireInteraction: !!o.requireInteraction, silent: !!o.silent,
+        data: o.data || {}
+      });
+      S.nfOk = (S.nfOk || 0) + 1; save();
+      return true;
+    } catch (e) {
+      S.nfErr = String((e && e.message) || e); save();
+      return false;
+    }
+  },
+  async close(tag) {
+    const reg = await NF.reg();
+    if (!reg || !reg.getNotifications) return;
+    try { (await reg.getNotifications({ tag: tag })).forEach(n => n.close()); } catch (e) { }
+  },
+  async list(tag) {
+    const reg = await NF.reg();
+    if (!reg || !reg.getNotifications) return [];
+    try {
+      const ns = await reg.getNotifications(tag ? { tag: tag } : undefined);
+      return ns.map(n => ({ title: n.title, body: n.body, tag: n.tag, renotify: n.renotify, requireInteraction: n.requireInteraction, data: n.data }));
+    } catch (e) { return []; }
+  }
+};
+const plain = t => String(t || '').replace(/\*/g, ' ').replace(/\s+/g, ' ').trim();
+const shortText = (t, n) => { const x = plain(t); return x.length > (n || 150) ? x.slice(0, (n || 150) - 1) + '…' : x; };
+/* a pool of short authentic duas, used to rotate the reminder text (never a made-up line) */
+function duaPool() {
+  return C.adhkar.flatMap(s => s.items).filter(i => i.text && plain(i.text).length <= 170 && plain(i.text).length > 20);
+}
+function nextDua() {
+  const p = duaPool();
+  if (!p.length) return '';
+  S.nfIdx = (S.nfIdx + 1) % p.length; save();
+  return plain(p[S.nfIdx].text);
+}
+function secFirstText(secId, i) {
+  const s = SEC(secId);
+  if (!s || !s.items.length) return '';
+  return shortText(s.items[i % s.items.length].text, 160);
+}
+/* the running-counter notification: one fixed tag, updated in place, closed when the wird is done */
+let counterTag = null;
+function counterNotify(name, done, total, go) {
+  if (!total) return;
+  const rem = Math.max(0, total - done);
+  counterTag = 'awradi-count';
+  if (rem <= 0) { NF.close(counterTag); return; }
+  NF.show({
+    title: 'أورادي', body: 'باقي ' + ar(rem) + ' من ' + ar(total) + ' · ' + name,
+    tag: counterTag, renotify: true, requireInteraction: true, silent: true, data: { go: go || '#/home' }
+  });
+}
 function prog(id) { return S.prog[id] || (S.prog[id] = { c: 0, segs: [], steps: {}, last: 0, bm: null }); }
 
 /* ---------- content indexes ---------- */
@@ -525,9 +621,12 @@ VIEWS.wird = p => {
       $('#done').onclick = () => {
         pr2.c = (pr2.c || 0) + 1; pr2.segs = it.segments.map(() => true); pr2.last = now(); save();
         $$('[data-seg]').forEach(el => { el.classList.add('done'); $('.tick', el).textContent = '✓'; });
+        counterNotify(it.title, it.segments.length, it.segments.length, '#/wird/' + it.id);
         toast('تقبل الله 🤍');
       };
+      counterNotify(it.title, pr2.segs.filter(Boolean).length, it.segments.length, '#/wird/' + it.id);
     },
+    _cleanup() { NF.close('awradi-count'); },
     after() {
       const pr3 = prog(it.id);
       if (pr3.bm && pr3.bm.seg > 0) {
@@ -749,7 +848,9 @@ VIEWS.daily = () => {
         if (cur < s.count) { p.steps[i] = cur + 1; save(); render(); }
         if (p.steps[i] >= s.count && cur + 1 === s.count) toast('تم ✓');
       });
-    }
+      counterNotify(C.daily.title, d.done, d.total, '#/daily');
+    },
+    _cleanup() { NF.close('awradi-count'); }
   };
 };
 
@@ -844,10 +945,12 @@ VIEWS.dhikr = p => {
         save(); render();
       };
       $('#tap').onclick = tap;
+      counterNotify(s.title, doneN, total, '#/dhikr/' + s.id + '/' + it.id);
       const pb = $('#prev'), nb = $('#next');
       if (pb && idx > 0) pb.onclick = () => nav('#/dhikr/' + s.id + '/' + s.items[idx - 1].id);
       if (nb && idx < s.items.length - 1) nb.onclick = () => nav('#/dhikr/' + s.id + '/' + s.items[idx + 1].id);
-    }
+    },
+    _cleanup() { NF.close('awradi-count'); }
   };
 };
 
@@ -870,9 +973,24 @@ function remGo(r) {
   return '#/home';
 }
 
+const EVERY_OPTS = [
+  { m: 5, t: '٥ دقايق' }, { m: 15, t: 'ربع ساعة' }, { m: 30, t: 'نص ساعة' },
+  { m: 60, t: 'ساعة' }, { m: 120, t: 'ساعتين' }
+];
+function permBlock(perm) {
+  if (perm === 'granted') return `<div class="muted small">الإشعارات مسموحة ✓ الإشعار بيطلع من المتصفح نفسه في شريط الإشعارات بأيقونة أورادي، ولو دوس عليه بيفتح البرنامج ويقفل.</div>`;
+  if (perm === 'denied') return `<div class="muted small">الإشعارات مرفوضة من المتصفح، فمش هيطلع إشعار في شريط الموبايل، واللي هيشتغل هو الكارت العايم جوه البرنامج بس وهو مفتوح.<br><b>إزاي تفتحها:</b> دوس على علامة القفل جنب عنوان الموقع في المتصفح ← «الإشعارات» ← «السماح»، وبعدها اخرج وادخل تاني.</div>`;
+  if (perm === 'unsupported') return `<div class="muted small">المتصفح ده مش بيدعم إشعارات النظام، فهيشتغل الكارت العايم جوه البرنامج بس.</div>`;
+  return `<div class="muted small">لسه مش مسموح. لو سمحت، الإشعار هيطلع في شريط الموبايل زي أي تطبيق. لو مش سمحت، هيشتغل الكارت العايم جوه البرنامج وهو مفتوح بس.</div>`;
+}
+
 VIEWS.reminder = () => {
+  const perm = NF.perm();
   if (!S.rem.length) S.rem = [{ id: 'r1', ref: 'daily', time: '07:00', on: true }, { id: 'r2', ref: 'daily', time: '18:00', on: true }];
-  const rows = S.rem.map((r, i) => `
+  const chips = EVERY_OPTS.map(o => `<button class="chip ${S.remMode === 'every' && S.every === o.m ? 'on' : ''}" data-every="${o.m}">${o.t}</button>`).join('')
+    + `<button class="chip ${S.remMode === 'every' && !S.every ? 'on' : ''}" data-every="0">مقفول</button>`
+    + `<button class="chip ${S.remMode === 'time' ? 'on' : ''}" data-mode="time">ميعاد محدد</button>`;
+  const fixedRows = S.rem.map((r, i) => `
     <div class="card">
       <div class="row between">
         <div class="grow"><b>${esc(remLabel(r))}</b><div class="muted small">كل يوم</div></div>
@@ -886,79 +1004,145 @@ VIEWS.reminder = () => {
         <button class="btn ghost sm" data-del="${i}">حذف</button>
       </div>
     </div>`).join('');
-  const perm = ('Notification' in window) ? Notification.permission : 'unsupported';
+  const adhRows = S.adhtimes.map((a, i) => `
+    <div class="card">
+      <div class="row between">
+        <div class="grow"><b>${esc(a.label)}</b>${a.id === 'salah' ? '<div class="muted small">ميعاد يدوي دلوقتي — هتتربط بمواقيت الصلاة في مرحلة تانية</div>' : '<div class="muted small">كل يوم</div>'}</div>
+        <button class="switch ${a.on ? 'on' : ''}" data-adh-sw="${i}" aria-label="تشغيل"></button>
+      </div>
+      <div class="row between" style="margin-top:12px">
+        <input type="time" value="${esc(a.time)}" data-adh-time="${i}" ${a.on ? '' : 'disabled'}>
+        <span class="muted small">${esc(a.label)}</span>
+      </div>
+    </div>`).join('');
+
   return {
     tab: 'reminder', title: 'التذكير',
     body: `
       <div class="card">
-        <b class="gold">إزاي الإشعار بيشتغل</b>
-        <div class="muted small" style="margin-top:8px">الإشعار العايم بيطلع على الشاشة في ميعاده طول ما البرنامج مفتوح. لو قفلت البرنامج، أندرويد ممكن يوقفه، والمتصفح مش بيقدر يشغّل مؤقت في الخلفية. ده قيد في المتصفح نفسه، مش في البرنامج، ومش هقولك إنه مضمون وهو مش مضمون.</div>
-        <div class="muted small" style="margin-top:8px">لو عايز ضمان كامل، سجّل نفس الميعاد في المنبه بتاع الموبايل كمان.</div>
+        <b class="gold">كل قد إيه يظهر التذكير</b>
+        <div class="muted small" style="margin:6px 0 12px">اختار الفاصل، وهيتحفظ ويفضل زي ما هو بعد ما تقفل وتفتح.</div>
+        <div class="chips">${chips}</div>
+        <div class="muted small" style="margin-top:12px">${S.remMode === 'time' ? 'دلوقتي شغال على «ميعاد محدد»: المواعيد اللي تحت.' : (!S.every ? 'التذكير مقفول.' : 'التذكير شغال كل ' + esc(EVERY_OPTS.find(o => o.m === S.every) ? EVERY_OPTS.find(o => o.m === S.every).t : S.every + ' دقيقة') + '.')}</div>
       </div>
-      ${rows}
-      <div class="row" style="gap:10px;margin-top:6px">
-        <button class="btn ghost sm grow" id="add">أضف تذكير</button>
-        <button class="btn sm grow" id="try">جرّب الإشعار دلوقتي</button>
-      </div>
-      <div class="divider"><span>إشعار المتصفح</span></div>
+
       <div class="card">
-        <div class="muted small">${perm === 'granted' ? 'الإشعارات مسموحة: لو البرنامج في الخلفية القريبة، الإشعار ممكن يظهر في شريط الموبايل.' : perm === 'denied' ? 'الإشعارات مرفوضة من إعدادات المتصفح. تقدر تسمح بيها من إعدادات الموقع.' : 'لو سمحت بالإشعارات، البرنامج هيستخدمها مع الإشعار العايم.'}</div>
-        ${perm === 'default' ? '<button class="btn ghost sm" id="perm" style="margin-top:10px">اسمح بالإشعارات</button>' : ''}
-      </div>`,
+        <b class="gold">إشعار المتصفح</b>
+        <div style="margin-top:8px">${permBlock(perm)}</div>
+        ${perm === 'default' ? '<button class="btn sm" id="perm" style="margin-top:12px">اسمح بالإشعارات</button>' : ''}
+        ${perm === 'granted' ? '<button class="btn ghost sm" id="try" style="margin-top:12px">جرّب الإشعار دلوقتي</button>' : '<button class="btn ghost sm" id="try" style="margin-top:12px">جرّب الإشعار دلوقتي</button>'}
+      </div>
+
+      <div class="divider"><span>مواعيد الأذكار</span></div>
+      ${adhRows}
+      <div class="card"><div class="muted small">لما الميعاد يجي، الإشعار جواه أول ذكر من القسم نفسه، مش مجرد «افتح البرنامج».</div></div>
+
+      <div class="divider"><span>مواعيد محددة</span></div>
+      <div class="card"><div class="muted small">المواعيد دي بتشتغل لما تختار «ميعاد محدد» فوق. تقدر تسيبها زي ما هي وتستخدم الفاصل.</div></div>
+      ${S.remMode === 'time' ? fixedRows : ''}
+      <div class="row" style="gap:10px;margin-top:6px">
+        <button class="btn ghost sm grow" id="add">أضف ميعاد</button>
+        <button class="btn ghost sm grow" id="try2">جرّب الإشعار</button>
+      </div>
+
+      <div class="card" style="margin-top:14px">
+        <b class="gold">الحقيقة كاملة</b>
+        <div class="muted small" style="margin-top:8px">إشعار المتصفح بيطلع من النظام بأيقونة أورادي، لكن شكله بشكله هو: المتصفح بيرسم الإشعار، مش البرنامج. الكارت بإطار دهبي زي اللي في التطبيقات مش ممكن من المتصفح — ده في نسخة الأندرويد بعدين.</div>
+        <div class="muted small" style="margin-top:8px">إشعار العدّاد بيفضل في الشريط لحد ما تخلّص الورد، لكن المتصفح مش بيمنعك إنك تمسحه بإيدك. لو مسحته، التحديث بتاعه بيقف.</div>
+        <div class="muted small" style="margin-top:8px">طول ما البرنامج مفتوح أو في الخلفية القريبة، الإشعارات بتطلع في ميعادها. لو قفلت البرنامج خالص، أندرويد بيوقف المؤقت ومفيش إشعار — ده قيد المتصفح نفسه. لو عايز ضمان كامل، سجّل نفس الميعاد في المنبه بتاع الموبايل كمان.</div>
+      </div>
+      <div style="height:110px"></div>`,
     mount() {
+      $$('[data-every]').forEach(b => b.onclick = () => {
+        S.remMode = 'every'; S.every = +b.dataset.every; S.lastRem = now(); save(); render();
+        toast(S.every ? 'التذكير كل ' + (EVERY_OPTS.find(o => o.m === S.every) || { t: S.every + ' دقيقة' }).t : 'التذكير مقفول');
+      });
+      $$('[data-mode]').forEach(b => b.onclick = () => { S.remMode = 'time'; save(); render(); });
       $$('[data-sw]').forEach(b => b.onclick = () => { const i = +b.dataset.sw; S.rem[i].on = !S.rem[i].on; save(); render(); });
       $$('[data-time]').forEach(inp => inp.onchange = () => { S.rem[+inp.dataset.time].time = inp.value; save(); toast('اتحفظ'); });
       $$('[data-ref]').forEach(sel => sel.onchange = () => { S.rem[+sel.dataset.ref].ref = sel.value; save(); render(); });
       $$('[data-del]').forEach(b => b.onclick = () => { S.rem.splice(+b.dataset.del, 1); save(); render(); });
-      $('#add').onclick = () => { S.rem.push({ id: 'r' + now(), ref: 'daily', time: '20:00', on: true }); save(); render(); };
-      $('#try').onclick = () => fireReminder({ ref: S.rem[0] ? S.rem[0].ref : 'daily', test: true });
-      const pb = $('#perm'); if (pb) pb.onclick = () => Notification.requestPermission().then(() => render());
+      $$('[data-adh-sw]').forEach(b => b.onclick = () => { const i = +b.dataset.adhSw; S.adhtimes[i].on = !S.adhtimes[i].on; save(); render(); });
+      $$('[data-adh-time]').forEach(inp => inp.onchange = () => { S.adhtimes[+inp.dataset.adhTime].time = inp.value; save(); toast('اتحفظ'); });
+      const add = $('#add'); if (add) add.onclick = () => { S.rem.push({ id: 'r' + now(), ref: 'daily', time: '20:00', on: true }); save(); render(); };
+      const pb = $('#perm'); if (pb) pb.onclick = async () => { await NF.ask(); render(); toast(NF.perm() === 'granted' ? 'الإشعارات مسموحة' : 'الإشعارات مش مسموحة'); };
+      const tb = $('#try'); if (tb) tb.onclick = () => fireReminder({ title: 'تجربة الإشعار', body: nextDua(), go: '#/home', tag: 'awradi-test', test: true });
+      const tb2 = $('#try2'); if (tb2) tb2.onclick = () => fireReminder({ title: 'تجربة الإشعار', body: nextDua(), go: '#/home', tag: 'awradi-test', test: true });
     }
   };
 };
 
 let floatTimer = null;
+/* one card + one system notification for every reminder path */
 function fireReminder(r) {
+  const title = r.title || 'تذكير';
+  const body = r.body || '';
+  const go = r.go || '#/home';
   const card = $('#floatcard');
   card.innerHTML = `<div class="inner">
-    <div class="hd"><span class="bell">${I.bell}</span><b>وقت ${esc(remLabel(r))}</b>
+    <div class="hd"><span class="bell">${I.bell}</span><b>${esc(title)}</b>
       <button class="xbtn" id="frx" aria-label="إغلاق">✕</button></div>
-    <div class="muted small" style="margin-bottom:12px">${esc(C.meta.app)} · تذكير</div>
+    <div class="muted small" style="margin-bottom:8px">${esc(C.meta.app)} · تذكير</div>
+    ${body ? `<div class="dhikr-text" style="font-size:1rem;margin-bottom:12px">${fmt(body)}</div>` : ''}
     <div class="row" style="gap:8px">
       <button class="btn sm grow" id="frgo">ابدأ</button>
       <button class="btn ghost sm" id="frsnooze">بعد ١٠ دقايق</button>
       <button class="btn ghost sm" id="froff">تمام</button>
     </div></div>`;
   card.classList.add('show');
-  $('#frgo').onclick = () => { card.classList.remove('show'); nav(remGo(r)); };
+  $('#frgo').onclick = () => { card.classList.remove('show'); nav(go); };
   $('#froff').onclick = () => card.classList.remove('show');
   $('#frx').onclick = () => card.classList.remove('show');
   $('#frsnooze').onclick = () => {
     card.classList.remove('show');
     setTimeout(() => fireReminder(r), 10 * 60 * 1000);
   };
-  if (!r.test && 'Notification' in window && Notification.permission === 'granted' && navigator.serviceWorker) {
-    navigator.serviceWorker.ready.then(reg => reg.showNotification('أورادي', {
-      body: 'وقت ' + remLabel(r), dir: 'rtl', lang: 'ar', tag: 'awradi-' + (r.id || 'x'),
-      icon: './icon-192.png', badge: './icon-192.png'
-    })).catch(() => { });
-  }
+  /* the real notification: title أورادي, a short authentic dua, rotating each time */
+  NF.show({
+    title: 'أورادي', body: body || title, tag: r.tag || 'awradi-rem',
+    renotify: true, data: { go: go }
+  });
   clearTimeout(floatTimer);
   floatTimer = setTimeout(() => card.classList.remove('show'), 120000);
+  return NF.perm();
+}
+function fireAdhkar(a) {
+  const text = secFirstText(a.go.replace('#/adhkar/', ''), S.nfIdx) || nextDua();
+  return fireReminder({ title: 'وقت ' + a.label, body: text, go: a.go, tag: 'awradi-adh-' + a.id });
 }
 function tickReminders() {
   const d = new Date();
   const key = today();
-  S.rem.forEach(r => {
-    if (!r.on || !r.time) return;
-    const parts = r.time.split(':').map(Number);
+  /* 1) فاصل التذكير */
+  if (S.remMode === 'every') {
+    if (S.every > 0 && now() - (S.lastRem || now()) >= S.every * 60000) {
+      S.lastRem = now(); save();
+      fireReminder({ title: 'تذكير', body: nextDua(), go: '#/daily', tag: 'awradi-rem' });
+    }
+  } else {
+    S.rem.forEach(r => {
+      if (!r.on || !r.time) return;
+      const parts = r.time.split(':').map(Number);
+      const sched = new Date(d.getFullYear(), d.getMonth(), d.getDate(), parts[0], parts[1], 0, 0);
+      const late = d - sched;
+      if (late < -30000 || late > 90 * 60000) return;
+      const k = key + '|' + r.id + '|' + r.time;
+      if (S.fired[k]) return;
+      S.fired[k] = 1; save();
+      fireReminder({ title: 'وقت ' + remLabel(r), body: nextDua(), go: remGo(r), tag: 'awradi-' + (r.id || 'x') });
+    });
+  }
+  /* 2) مواعيد الأذكار */
+  (S.adhtimes || []).forEach(a => {
+    if (!a.on || !a.time) return;
+    const parts = a.time.split(':').map(Number);
     const sched = new Date(d.getFullYear(), d.getMonth(), d.getDate(), parts[0], parts[1], 0, 0);
     const late = d - sched;
     if (late < -30000 || late > 90 * 60000) return;
-    const k = key + '|' + r.id + '|' + r.time;
+    const k = key + '|adhkar|' + a.id + '|' + a.time;
     if (S.fired[k]) return;
     S.fired[k] = 1; save();
-    fireReminder(r);
+    fireAdhkar(a);
   });
 }
 
@@ -1020,6 +1204,14 @@ VIEWS.about = () => ({
     <div class="card">
       <b class="gold">اللي لسه</b>
       <div class="small" style="margin-top:8px">الأصوات: في تحديث بعد كده. والشاذلية والقادرية مش في البرنامج ده: نصوصهم عندنا نسخ مصوّرة، ومحتاجة مقابلة سطر بسطر قبل ما تدخل، ودي حاجة منفصلة هنتكلم فيها بعدين.</div>
+    </div>
+    <div class="card">
+      <b class="gold">الإشعارات: إيه اللي بيشتغل وإيه اللي لأ</b>
+      <div class="small" style="margin-top:8px;line-height:1.9">
+        <p><b>بيشتغل والبرنامج مفتوح أو في الخلفية القريبة:</b> إشعار من المتصفح نفسه في شريط الموبايل بأيقونة أورادي، بفاصل تختاره أنت (٥ دقايق لحد ساعتين) أو في ميعاد محدد، وإشعار لكل ذكر في ميعاده، وإشعار ثابت بالعدّاد طول ما فيه ورد شغال.</p>
+        <p><b>والبرنامج مقفول خالص:</b> لأ. أندرويد بيوقف مؤقتات المتصفح لما التطبيق يتقفل، فمفيش إشعار في الوقت ده. ده قيد في المتصفح مش في البرنامج، ولو عايز ضمان كامل سجّل نفس الميعاد في منبه الموبايل كمان.</p>
+        <p><b>شكل الإشعار:</b> المتصفح بيرسمه بشكله هو — مش ممكن إطار دهبي ولا شكل مخصص من صفحة ويب. الكارت الدهبي بتاع البرنامج بيظهر جوه البرنامج بس.</p>
+      </div>
     </div>
     <div class="card"><div class="small muted">البرنامج بيشتغل من غير إنترنت، وكل حاجة محفوظة على جهازك لوحده.</div></div>
     <div style="height:16px"></div>`
@@ -1101,7 +1293,7 @@ function boot() {
   }
   setInterval(tickReminders, 20000);
   tickReminders();
-  if ('serviceWorker' in navigator && !NOSPLASH) navigator.serviceWorker.register('./sw.js').catch(() => { });
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => { });
 }
 window.addEventListener('hashchange', render);
 document.addEventListener('DOMContentLoaded', () => {
