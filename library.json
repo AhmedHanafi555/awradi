@@ -1,0 +1,4085 @@
+{
+ "library": "أورادي",
+ "schema_version": 1,
+ "generated_at": "2026-12-24",
+ "notes": {
+  "part_limit": "كل ملف أقل من 15 ميجا، والأجزاء مقسمة على حدود طبيعية (كتاب/باب أو سورة)",
+  "hadith_record": "{n: رقم الحديث, id: معرّف ثابت, text: النص كاملًا, isnad: السند, matn: المتن, grades: أحكام العلماء, refs: ترقيمات أخرى}",
+  "ayah_record": "لكل سورة: passages [{from,to,text}] و index {رقم الآية: ترتيب المقطع}",
+  "quran_record": "لكل سورة: ayahs [{a,text}]"
+ },
+ "totals": {
+  "books": 50,
+  "parts": 70,
+  "bytes": 441633308,
+  "hadiths": 251409,
+  "tafsir_ayahs": 31166,
+  "quran_ayahs": 6236,
+  "largest_part_bytes": 12576531
+ },
+ "books": [
+  {
+   "id": "bukhari",
+   "name": "صحيح البخاري",
+   "author": "الإمام محمد بن إسماعيل البخاري (ت 256هـ)",
+   "kind": "hadith",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/bukhari/part-01.json",
+     "size_bytes": 9755910,
+     "sha256": "7b93ae23cc58ec7ffb2435fe2dfca5ed5bc0fc77406c73202a7cd33b03678db0",
+     "items": 90,
+     "titles": [
+      "بدء الوحي",
+      "كتاب الإيمان",
+      "كتاب العلم",
+      "كتاب الوضوء",
+      "كتاب الغسل",
+      "كتاب الحيض",
+      "كتاب التيمم",
+      "كتاب الصلاة",
+      "كتاب مواقيت الصلاة",
+      "كتاب الأذان",
+      "كتاب الجمعة",
+      "أبواب صلاة الخوف",
+      "كتاب العيدين",
+      "كتاب الوتر",
+      "كتاب الاستسقاء",
+      "كتاب الكسوف",
+      "أبواب سجود القرآن",
+      "أبواب تقصير الصلاة",
+      "أبواب التهجد",
+      "كتاب فضل الصلاة في مسجد مكة والمدينة",
+      "كتاب العمل في الصلاة",
+      "كتاب السهو",
+      "كتاب الجنائز",
+      "كتاب الزكاة",
+      "كتاب الحج",
+      "أبواب العمرة",
+      "أبواب المحصر وجزاء الصيد",
+      "باب جزاء الصيد ونحوه",
+      "فضائل المدينة",
+      "كتاب الصوم",
+      "كتاب صلاة التراويح",
+      "كتاب فضل ليلة القدر",
+      "أبواب الاعتكاف",
+      "كتاب البيوع.",
+      "كتاب السلم",
+      "كتاب الشفعة",
+      "كتاب الإجارة",
+      "كتاب الحولات",
+      "كتاب الكفالة",
+      "كتاب الوكالة"
+     ]
+    }
+   ],
+   "size_bytes": 9755910,
+   "counts": {
+    "hadiths": 7481,
+    "kitabs": 97,
+    "babs": 3212,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "bukhari:<n>"
+   },
+   "edition": "صحيح البخاري - ط السلطانية (مصوّرة طوق النجاة)",
+   "title": "صحيح البخاري",
+   "size": 9755910,
+   "files": [
+    {
+     "name": "bukhari.json",
+     "path": "hadith/bukhari/part-01.json",
+     "part": 1,
+     "size_bytes": 9755910,
+     "sha256": "7b93ae23cc58ec7ffb2435fe2dfca5ed5bc0fc77406c73202a7cd33b03678db0",
+     "items": 90
+    }
+   ],
+   "pack": "hadith-core.zip"
+  },
+  {
+   "id": "muslim",
+   "name": "صحيح مسلم",
+   "author": "الإمام مسلم بن الحجاج النيسابوري (ت 261هـ)",
+   "kind": "hadith",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/muslim/part-01.json",
+     "size_bytes": 9659400,
+     "sha256": "8824dbdeca8336de90baf2491bf2e37a0038bc231d008c7cfa156960ad510668",
+     "items": 244,
+     "titles": [
+      "مقدمة",
+      "كتاب الإيمان.",
+      "كتاب الطهارة",
+      "كتاب الحيض",
+      "كتاب الصلاة",
+      "كتاب المساجد ومواضع الصلاة.",
+      "كتاب صلاة المسافرين وقصرها",
+      "كتاب الجمعة",
+      "كتاب صلاة العيدين",
+      "كتاب صلاة الاستسقاء.",
+      "كتاب الجنائز",
+      "كتاب الزكاة.",
+      "كتاب الصيام.",
+      "كتاب الاعتكاف.",
+      "كتاب الحج",
+      "كتاب النكاح",
+      "كتاب الرضاع.",
+      "كتاب الطلاق",
+      "كتاب اللعان",
+      "كتاب العتق",
+      "كتاب البيوع",
+      "كتاب الفرائض",
+      "كتاب الهبات",
+      "كتاب الوصية",
+      "كتاب النذر",
+      "كتاب الأيمان",
+      "كتاب القسامة والمحاربين والقصاص والديات",
+      "كتاب الحدود",
+      "كتاب الأقضية",
+      "كتاب اللقطة",
+      "كتاب الجهاد والسير",
+      "كتاب الإمارة",
+      "كتاب الصيد والذبائح وما يؤكل من الحيوان",
+      "كتاب الأضاحي",
+      "كتاب الأشربة",
+      "كتاب اللباس والزينة",
+      "كتاب الآداب",
+      "كتاب السلام",
+      "كتاب قتل الحيات وغيرها",
+      "كتاب الألفاظ من الأدب وغيرها"
+     ]
+    }
+   ],
+   "size_bytes": 9659400,
+   "counts": {
+    "hadiths": 7733,
+    "kitabs": 56,
+    "babs": 1332,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "muslim:<n>"
+   },
+   "edition": "صحيح مسلم - ط التركية",
+   "title": "صحيح مسلم",
+   "size": 9659400,
+   "files": [
+    {
+     "name": "muslim.json",
+     "path": "hadith/muslim/part-01.json",
+     "part": 1,
+     "size_bytes": 9659400,
+     "sha256": "8824dbdeca8336de90baf2491bf2e37a0038bc231d008c7cfa156960ad510668",
+     "items": 244
+    }
+   ],
+   "pack": "hadith-core.zip"
+  },
+  {
+   "id": "abudawud",
+   "name": "سنن أبي داود",
+   "author": "الإمام أبو داود السجستاني (ت 275هـ)",
+   "kind": "hadith",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/abudawud/part-01.json",
+     "size_bytes": 7376874,
+     "sha256": "9c4ec20a38fbfdfddb19e978ef034c098c134c1dd779161fbdab952df00f1f98",
+     "items": 75,
+     "titles": [
+      "١ - كتاب الطهارة",
+      "٢ - كتاب الصلاة",
+      "تفريع أبواب الصفوف",
+      "تفريع أبواب السترة",
+      "أبواب تفريع استفتاح الصلاة",
+      "باب تفريع أبواب الركوع والسجود",
+      "تفريع أبواب الجمعة",
+      "٣ - جماع أبواب صلاة الاستسقاء وتفريعها",
+      "٤ - تفريع صلاة السفر",
+      "٥ - باب تفريع أبواب التطوع وركعات السنة",
+      "أبواب قيام الليل",
+      "٦ - باب تفريع أبواب شهر رمضان",
+      "أبواب قراءة القرآن وتحزيبه وترتيله",
+      "٧ - باب تفريع أبواب السجود، وكم سجدة في القرآن",
+      "٨ - باب تفريع أبواب الوتر",
+      "٩ - كتاب الزكاة",
+      "١٠ - كتاب اللقطة",
+      "١١ - كتاب المناسك",
+      "١٢ - كتاب النكاح",
+      "١٣ - كتاب الطلاق",
+      "١٤ - كتاب الصوم",
+      "١٥ - كتاب الجهاد",
+      "١٦ - كتاب الضحايا",
+      "كتاب الصيد",
+      "١٧ - كتاب الوصايا",
+      "١٨ - كتاب الفرائض",
+      "١٩ - كتاب الخراج والإمارة والفيء",
+      "٢٠ - كتاب الجنائز",
+      "٢١ - كتاب الأيمان والنذور",
+      "٢٢ - كتاب البيوع",
+      "أبواب الإجارة",
+      "٢٣ - كتاب الأقضية",
+      "٢٤ - كتاب العلم",
+      "٢٥ - كتاب الأشربة",
+      "٢٦ - كتاب الأطعمة",
+      "٢٧ - كتاب الطب",
+      "٢٨ - كتاب العتق",
+      "٢٩ - كتاب الحروف والقراءات",
+      "٣٠ - كتاب الحمام",
+      "٣١ - كتاب اللباس"
+     ]
+    }
+   ],
+   "size_bytes": 7376874,
+   "counts": {
+    "hadiths": 5274,
+    "kitabs": 50,
+    "babs": 1868,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "abudawud:<n>"
+   },
+   "edition": "سنن أبي داود - ت محيي الدين عبد الحميد",
+   "grades_source": {
+    "name": "fawazahmed0/hadith-api",
+    "url": "https://github.com/fawazahmed0/hadith-api",
+    "license": "Unlicense (public domain)",
+    "matched_hadiths": 5039,
+    "method": "طوبق رقم الحديث مع نص المصدرين (تطابق أول ٦٠ حرفًا بعد التطبيع)"
+   },
+   "title": "سنن أبي داود",
+   "size": 7376874,
+   "files": [
+    {
+     "name": "abudawud.json",
+     "path": "hadith/abudawud/part-01.json",
+     "part": 1,
+     "size_bytes": 7376874,
+     "sha256": "9c4ec20a38fbfdfddb19e978ef034c098c134c1dd779161fbdab952df00f1f98",
+     "items": 75
+    }
+   ],
+   "pack": "hadith-core.zip"
+  },
+  {
+   "id": "tirmidhi",
+   "name": "جامع الترمذي",
+   "author": "الإمام أبو عيسى الترمذي (ت 279هـ)",
+   "kind": "hadith",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/tirmidhi/part-01.json",
+     "size_bytes": 6733560,
+     "sha256": "9b6cf3f5757d008041c24081b8c29830d7a884d8bfd158eb91c3172b8535aa13",
+     "items": 0,
+     "titles": [
+      "أبواب الطهارة عن رسول الله ﷺ",
+      "أبواب الصلاة\nعن رسول الله ﷺ",
+      "أبواب الوتر",
+      "أبواب ٣٠ الجمعة",
+      "أبواب العيدين",
+      "أبواب السفر",
+      "أبواب الزكاة\nعن رسول الله ﷺ",
+      "أبواب الصوم\nعن رسول الله ﷺ",
+      "أبواب الحج\nعن رسول الله ﷺ",
+      "أبواب الجنائز\nعن رسول الله ﷺ",
+      "أبواب النكاح\nعن رسول الله ﷺ",
+      "أبواب الرضاع\nعن رسول الله ﷺ",
+      "أبواب الطلاق واللعان\nعن رسول الله ﷺ",
+      "أبواب البيوع\nعن رسول الله ﷺ",
+      "أبواب الأحكام عن رسول الله ﷺ",
+      "أبواب الديات عن رسول الله ﷺ",
+      "أبواب الحدود عن رسول الله ﷺ",
+      "أبواب الصيد عن رسول الله ﷺ",
+      "أبواب الأطعمة",
+      "أبواب الأحكام والفوائد",
+      "أبواب الأضاحي\nعن رسول الله ﷺ",
+      "أبواب النذور والأيمان عن رسول الله ﷺ",
+      "أبواب السير عن رسول الله ﷺ",
+      "أبواب فضائل الجهاد عن رسول الله ﷺ",
+      "أبواب الجهاد عن رسول الله ﷺ",
+      "أبواب اللباس\nعن رسول الله ﷺ",
+      "أبواب الأطعمة عن رسول الله ﷺ",
+      "أبواب الأشربة عن رسول الله ﷺ",
+      "أبواب البر والصلة\nعن رسول الله ﷺ",
+      "أبواب الطب\nعن رسول الله ﷺ",
+      "أبواب الفرائض\nعن رسول الله ﷺ",
+      "أبواب الوصايا\nعن رسول الله ﷺ",
+      "أبواب الولاء والهبة عن رسول الله ﷺ",
+      "أبواب القدر عن رسول الله ﷺ",
+      "أبواب الفتن عن رسول الله ﷺ",
+      "أبواب الرؤيا\nعن رسول الله ﷺ",
+      "أبواب الشهادات عن رسول الله ﷺ",
+      "أبواب الزهد عن رسول الله ﷺ",
+      "أبواب صفة القيامة والرقائق والورع عن رسول الله ﷺ",
+      "أبواب صفة الجنة\nعن رسول الله ﷺ"
+     ]
+    }
+   ],
+   "size_bytes": 6733560,
+   "counts": {
+    "hadiths": 4336,
+    "kitabs": 51,
+    "babs": 2309,
+    "empty_dropped": 8
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "tirmidhi:<n>"
+   },
+   "edition": "سنن الترمذي - ت بشار",
+   "title": "جامع الترمذي",
+   "size": 6733560,
+   "files": [
+    {
+     "name": "tirmidhi.json",
+     "path": "hadith/tirmidhi/part-01.json",
+     "part": 1,
+     "size_bytes": 6733560,
+     "sha256": "9b6cf3f5757d008041c24081b8c29830d7a884d8bfd158eb91c3172b8535aa13",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-core.zip"
+  },
+  {
+   "id": "nasai",
+   "name": "سنن النسائي",
+   "author": "الإمام أبو عبد الرحمن النسائي (ت 303هـ)",
+   "kind": "hadith",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/nasai/part-01.json",
+     "size_bytes": 7361156,
+     "sha256": "9781a2757d29da28538f56506657d26808b6d834bb25f878e4e7a85e9ebf0f61",
+     "items": 0,
+     "titles": [
+      "[١] كتاب الطهارة",
+      "[٢] كتاب: المياه",
+      "[٣] كتاب: الحيض والاستحاضة",
+      "[٤] كتاب: الغسل والتيمم",
+      "[٥] كتاب الصلاة",
+      "[٦] كتاب: المواقيت",
+      "[٧] كتاب الأذان.",
+      "[٨] كتاب المساجد.",
+      "[٩] كتاب القبلة",
+      "[١٠] كتاب الإمامة.",
+      "[١١] كتاب: الافتتاح",
+      "[١٢] كتاب التطبيق",
+      "[١٣] كتاب السهو",
+      "[١٤] كتاب الجمعة",
+      "[١٥] كتاب تقصير الصلاة في السفر",
+      "[١٦] كتاب الكسوف.",
+      "[١٧] كتاب الاستسقاء",
+      "[١٨] كتاب صلاة الخوف",
+      "[١٩] كتاب صلاة العيدين",
+      "[٢٠] كتاب قيام الليل وتطوع النهار",
+      "[٢١] كتاب الجنائز",
+      "[٢٢] كتاب الصيام.",
+      "[٢٣] كتاب الزكاة",
+      "[٢٤] كتاب مناسك الحج.",
+      "[٢٥] كتاب الجهاد",
+      "[٢٦] كتاب النكاح.",
+      "[٢٧] كتاب الطلاق.",
+      "[٢٨] كتاب الخيل",
+      "[٢٩] كتاب الأحباس",
+      "[٣٠] كتاب الوصايا.",
+      "[٣١] كتاب: النحل",
+      "[٣٢] كتاب: الهبة",
+      "[٣٣] كتاب: الرقبى",
+      "[٣٤] كتاب: العمرى",
+      "[٣٥] كتاب: الأيمان والنذور",
+      "كتاب: المزارعة",
+      "[٣٦] كتاب عشرة النساء",
+      "[٣٧] كتاب تحريم الدم",
+      "[٣٨] كتاب قسم الفيء",
+      "[٣٩] كتاب البيعة"
+     ]
+    }
+   ],
+   "size_bytes": 7361156,
+   "counts": {
+    "hadiths": 5765,
+    "kitabs": 52,
+    "babs": 2532,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "nasai:<n>"
+   },
+   "edition": "سنن النسائي - ط المصرية",
+   "grades_source": {
+    "name": "fawazahmed0/hadith-api",
+    "url": "https://github.com/fawazahmed0/hadith-api",
+    "license": "Unlicense (public domain)",
+    "matched_hadiths": 5501,
+    "method": "طوبق رقم الحديث مع نص المصدرين (تطابق أول ٦٠ حرفًا بعد التطبيع)"
+   },
+   "title": "سنن النسائي",
+   "size": 7361156,
+   "files": [
+    {
+     "name": "nasai.json",
+     "path": "hadith/nasai/part-01.json",
+     "part": 1,
+     "size_bytes": 7361156,
+     "sha256": "9781a2757d29da28538f56506657d26808b6d834bb25f878e4e7a85e9ebf0f61",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-core.zip"
+  },
+  {
+   "id": "ibnmajah",
+   "name": "سنن ابن ماجه",
+   "author": "الإمام ابن ماجه القزويني (ت 273هـ)",
+   "kind": "hadith",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/ibnmajah/part-01.json",
+     "size_bytes": 4803706,
+     "sha256": "a5400565be2dde1243d4351d4965cde21127999f9c5ade3864680955df2acbfa",
+     "items": 0,
+     "titles": [
+      "[افتتاح الكتاب في الإيمان وفضائل الصحابة والعلم]",
+      "١ - كتاب الطهارة وسننها",
+      "٢ - كتاب الصلاة",
+      "٣ - كتاب الأذان، والسنة فيه",
+      "٤ - كتاب المساجد والجماعات",
+      "٥ - كتاب إقامة الصلاة والسنة فيها",
+      "٦ - كتاب الجنائز",
+      "٧ - كتاب الصيام",
+      "٨ - كتاب الزكاة",
+      "٩ - كتاب النكاح",
+      "١٠ - كتاب الطلاق",
+      "١١ - كتاب الكفارات",
+      "١٢ - كتاب التجارات",
+      "١٣ - كتاب الأحكام",
+      "١٤ - كتاب الهبات",
+      "١٥ - كتاب الصدقات",
+      "١٦ - كتاب الرهون",
+      "١٧ - كتاب الشفعة",
+      "١٨ - كتاب اللقطة",
+      "١٩ - كتاب العتق",
+      "٢٠ - كتاب الحدود",
+      "٢١ - كتاب الديات",
+      "٢٢ - كتاب الوصايا",
+      "٢٣ - كتاب الفرائض",
+      "٢٤ - كتاب الجهاد",
+      "٢٥ - كتاب المناسك",
+      "٢٦ - كتاب الأضاحي",
+      "٢٧ - كتاب الذبائح",
+      "٢٨ - كتاب الصيد",
+      "٢٩ - كتاب الأطعمة",
+      "٣٠ - كتاب الأشربة",
+      "٣١ - كتاب الطب",
+      "٣٢ - كتاب اللباس",
+      "٣٣ - كتاب الأدب",
+      "٣٤ - كتاب الدعاء",
+      "٣٥ - كتاب تعبير الرؤيا",
+      "٣٦ - كتاب الفتن",
+      "٣٧ - كتاب الزهد"
+     ]
+    }
+   ],
+   "size_bytes": 4803706,
+   "counts": {
+    "hadiths": 4341,
+    "kitabs": 38,
+    "babs": 1525,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "ibnmajah:<n>"
+   },
+   "edition": "سنن ابن ماجه - ت عبد الباقي",
+   "title": "سنن ابن ماجه",
+   "size": 4803706,
+   "files": [
+    {
+     "name": "ibnmajah.json",
+     "path": "hadith/ibnmajah/part-01.json",
+     "part": 1,
+     "size_bytes": 4803706,
+     "sha256": "a5400565be2dde1243d4351d4965cde21127999f9c5ade3864680955df2acbfa",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-core.zip"
+  },
+  {
+   "id": "malik",
+   "name": "موطأ مالك",
+   "author": "الإمام مالك بن أنس (ت 179هـ)",
+   "kind": "hadith",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/malik/part-01.json",
+     "size_bytes": 2470487,
+     "sha256": "7437e326518ac3a52adaca6572fdcc0f0a36045c96d0df5396e73e3ab7307831",
+     "items": 1,
+     "titles": [
+      "١ - كتاب وقوت الصلاة",
+      "٢ - كتاب الطهارة",
+      "٣ - كتاب الصلاة",
+      "٤ - كتاب السهو",
+      "٥ - كتاب الجمعة",
+      "٦ - كتاب الصلاة في رمضان",
+      "٧ - كتاب صلاة الليل",
+      "٨ - كتاب صلاة الجماعة",
+      "٩ - كتاب قصر الصلاة في السفر",
+      "١٠ - كتاب العيدين",
+      "١١ - كتاب صلاة الخوف",
+      "١٢ - كتاب صلاة الكسوف",
+      "١٣ - كتاب الاستسقاء",
+      "١٤ - كتاب القبلة",
+      "١٥ - كتاب القرآن",
+      "١٦ - كتاب الجنائز",
+      "١٧ - كتاب الزكاة",
+      "١٨ - كتاب الصيام",
+      "١٩ - كتاب الاعتكاف",
+      "٢٠ - كتاب الحج",
+      "٢١ - كتاب الجهاد",
+      "٢٢ - كتاب النذور والأيمان",
+      "٢٣ - كتاب الضحايا",
+      "٢٤ - كتاب الذبائح",
+      "٢٥ - كتاب الصيد",
+      "٢٦ - كتاب العقيقة",
+      "٢٧ - كتاب الفرائض",
+      "٢٨ - كتاب النكاح",
+      "٢٩ - كتاب الطلاق",
+      "٣٠ - كتاب الرضاع",
+      "٣١ - كتاب البيوع",
+      "٣٢ - كتاب القراض",
+      "٣٣ - كتاب المساقاة",
+      "٣٤ - كتاب كراء الأرض",
+      "٣٥ - كتاب الشفعة",
+      "٣٦ - كتاب الأقضية",
+      "٣٧ - كتاب الوصية",
+      "٣٨ - كتاب العتق والولاء",
+      "٣٩ - كتاب المكاتب",
+      "٤٠ - كتاب المدبر"
+     ]
+    }
+   ],
+   "size_bytes": 2470487,
+   "counts": {
+    "hadiths": 1903,
+    "kitabs": 61,
+    "babs": 655,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "malik:<n>"
+   },
+   "edition": "موطأ مالك - رواية يحيى - ت عبد الباقي",
+   "title": "موطأ مالك",
+   "size": 2470487,
+   "files": [
+    {
+     "name": "malik.json",
+     "path": "hadith/malik/part-01.json",
+     "part": 1,
+     "size_bytes": 2470487,
+     "sha256": "7437e326518ac3a52adaca6572fdcc0f0a36045c96d0df5396e73e3ab7307831",
+     "items": 1
+    }
+   ],
+   "pack": "hadith-core.zip"
+  },
+  {
+   "id": "darimi",
+   "name": "سنن الدارمي",
+   "author": "الإمام عبد الله بن عبد الرحمن الدارمي (ت 255هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/darimi/part-01.json",
+     "size_bytes": 3306455,
+     "sha256": "ce5b659bde895ce2ac737f9c95c650bdfffa6dac43293bc3aa5383910d6375b5",
+     "items": 0,
+     "titles": [
+      "المقدمة",
+      "١ - كتاب الطهارة",
+      "٢ - كتاب الصلاة",
+      "أبواب العيدين",
+      "٣ - من كتاب الزكاة",
+      "٤ - ومن كتاب الصوم",
+      "٥ - من كتاب المناسك",
+      "٦ - من كتاب الأضاحي",
+      "٧ - ومن كتاب الصيد",
+      "٨ - ومن كتاب الأطعمة",
+      "٩ - ومن كتاب الأشربة",
+      "١٠ - ومن كتاب الرؤيا",
+      "١١ - ومن كتاب النكاح",
+      "١٢ - ومن كتاب الطلاق",
+      "١٣ - ومن كتاب الحدود",
+      "١٤ - ومن كتاب النذور والأيمان",
+      "١٥ - ومن كتاب الديات",
+      "١٦ - كتاب الجهاد",
+      "١٧ - ومن كتاب السير",
+      "١٨ - ومن كتاب البيوع",
+      "١٩ - ومن كتاب الاستئذان",
+      "٢٠ - ومن كتاب الرقاق",
+      "٢١ - ومن كتاب الفرائض",
+      "٢٢ - من كتاب الوصايا",
+      "٢٣ - ومن كتاب فضائل القرآن"
+     ]
+    }
+   ],
+   "size_bytes": 3306455,
+   "counts": {
+    "hadiths": 3545,
+    "kitabs": 25,
+    "babs": 1373,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "darimi:<n>"
+   },
+   "edition": "مسند الدارمي - ت حسين أسد",
+   "title": "سنن الدارمي",
+   "size": 3306455,
+   "files": [
+    {
+     "name": "darimi.json",
+     "path": "hadith/darimi/part-01.json",
+     "part": 1,
+     "size_bytes": 3306455,
+     "sha256": "ce5b659bde895ce2ac737f9c95c650bdfffa6dac43293bc3aa5383910d6375b5",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-core.zip"
+  },
+  {
+   "id": "ahmad",
+   "name": "مسند أحمد",
+   "author": "الإمام أحمد بن حنبل (ت 241هـ)",
+   "kind": "hadith",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/ahmad/part-01.json",
+     "size_bytes": 3965589,
+     "sha256": "caee86fa6b2c7248cb05f3c6dbe877814bf06cf1ea6b5c7d09e418d864194802",
+     "items": 0,
+     "titles": [
+      "مسند العشرة المبشرين بالجنة",
+      "مسند الصحابة بعد العشرة",
+      "مسند أهل البيت رضوان الله عليهم أجمعين",
+      "ومن مسند بني هاشم"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "hadith/ahmad/part-02.json",
+     "size_bytes": 11942569,
+     "sha256": "cf33a9958de91d823dd4cd639f7bc76d53b6a82d1f26759e343403b8f95c2b83",
+     "items": 0,
+     "titles": [
+      "مسند المكثرين من الصحابة",
+      "مسند المكيين"
+     ]
+    },
+    {
+     "n": 3,
+     "file": "hadith/ahmad/part-03.json",
+     "size_bytes": 12178383,
+     "sha256": "520e719c6c6fa84ce760735cacdcf188f0587ea1564b3e5164cb016497c03949",
+     "items": 140,
+     "titles": [
+      "مسند المدنيين",
+      "مسند الشاميين",
+      "مسند الكوفيين",
+      "مسند البصريين",
+      "مسند الأنصار",
+      "تتمة مسند الأنصار",
+      "أحاديث رجال من أصحاب النبي ﷺ",
+      "الملحق المستدرك من مسند الأنصار",
+      "مسند النساء"
+     ]
+    },
+    {
+     "n": 4,
+     "file": "hadith/ahmad/part-04.json",
+     "size_bytes": 593897,
+     "sha256": "dfd541eda962654de296b05fc523bd1a782b184755da4b90b9bba20c79d2a7b5",
+     "items": 0,
+     "titles": [
+      "مسند القبائل"
+     ]
+    }
+   ],
+   "size_bytes": 28680438,
+   "counts": {
+    "hadiths": 27757,
+    "kitabs": 16,
+    "babs": 1326,
+    "empty_dropped": 11
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "ahmad:<n>"
+   },
+   "edition": "مسند أحمد - ط الرسالة",
+   "title": "مسند أحمد",
+   "size": 28680438,
+   "files": [
+    {
+     "name": "ahmad-part-01.json",
+     "path": "hadith/ahmad/part-01.json",
+     "part": 1,
+     "size_bytes": 3965589,
+     "sha256": "caee86fa6b2c7248cb05f3c6dbe877814bf06cf1ea6b5c7d09e418d864194802",
+     "items": 0
+    },
+    {
+     "name": "ahmad-part-02.json",
+     "path": "hadith/ahmad/part-02.json",
+     "part": 2,
+     "size_bytes": 11942569,
+     "sha256": "cf33a9958de91d823dd4cd639f7bc76d53b6a82d1f26759e343403b8f95c2b83",
+     "items": 0
+    },
+    {
+     "name": "ahmad-part-03.json",
+     "path": "hadith/ahmad/part-03.json",
+     "part": 3,
+     "size_bytes": 12178383,
+     "sha256": "520e719c6c6fa84ce760735cacdcf188f0587ea1564b3e5164cb016497c03949",
+     "items": 140
+    },
+    {
+     "name": "ahmad-part-04.json",
+     "path": "hadith/ahmad/part-04.json",
+     "part": 4,
+     "size_bytes": 593897,
+     "sha256": "dfd541eda962654de296b05fc523bd1a782b184755da4b90b9bba20c79d2a7b5",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-core.zip"
+  },
+  {
+   "id": "tabaranikabir",
+   "name": "المعجم الكبير",
+   "author": "الإمام الطبراني (ت 360هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/tabaranikabir/part-01.json",
+     "size_bytes": 10150937,
+     "sha256": "74888c9b9dde3bd0ed9a324cb9edec1b0d2bf8b781eedc01eabbfb11d8cc3de4",
+     "items": 41,
+     "titles": [
+      "العشرة",
+      "باب الألف",
+      "باب الباء",
+      "باب التاء",
+      "باب الثاء",
+      "باب الجيم",
+      "باب الحاء",
+      "باب الخاء",
+      "باب الدال",
+      "باب الذال",
+      "باب الراء",
+      "باب الزاي",
+      "باب السين",
+      "باب الشين",
+      "باب الصاد",
+      "باب الضاد",
+      "باب الطاء",
+      "باب الظاء"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "hadith/tabaranikabir/part-02.json",
+     "size_bytes": 12099548,
+     "sha256": "e50c08eec57b6f950b6fae9bdb17a15cc615cfda89df23050af72c4bb8db0a6f",
+     "items": 0,
+     "titles": [
+      "باب العين",
+      "باب الغين",
+      "باب الفاء",
+      "باب القاف",
+      "باب الكاف",
+      "باب اللام",
+      "باب الميم"
+     ]
+    },
+    {
+     "n": 3,
+     "file": "hadith/tabaranikabir/part-03.json",
+     "size_bytes": 5115903,
+     "sha256": "772f1808a3bee9a7c7d42a3eb8cd6b3437d184f7721acb77e4682db07ae35590",
+     "items": 0,
+     "titles": [
+      "باب الواو",
+      "باب الهاء",
+      "باب اللام ألف",
+      "باب الياء",
+      "مسند من يعرف بالكنى",
+      "مسند النساء"
+     ]
+    }
+   ],
+   "size_bytes": 27366388,
+   "counts": {
+    "hadiths": 21922,
+    "kitabs": 31,
+    "babs": 4750,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "tabaranikabir:<n>"
+   },
+   "edition": "المعجم الكبير للطبراني",
+   "title": "المعجم الكبير",
+   "size": 27366388,
+   "files": [
+    {
+     "name": "tabaranikabir-part-01.json",
+     "path": "hadith/tabaranikabir/part-01.json",
+     "part": 1,
+     "size_bytes": 10150937,
+     "sha256": "74888c9b9dde3bd0ed9a324cb9edec1b0d2bf8b781eedc01eabbfb11d8cc3de4",
+     "items": 41
+    },
+    {
+     "name": "tabaranikabir-part-02.json",
+     "path": "hadith/tabaranikabir/part-02.json",
+     "part": 2,
+     "size_bytes": 12099548,
+     "sha256": "e50c08eec57b6f950b6fae9bdb17a15cc615cfda89df23050af72c4bb8db0a6f",
+     "items": 0
+    },
+    {
+     "name": "tabaranikabir-part-03.json",
+     "path": "hadith/tabaranikabir/part-03.json",
+     "part": 3,
+     "size_bytes": 5115903,
+     "sha256": "772f1808a3bee9a7c7d42a3eb8cd6b3437d184f7721acb77e4682db07ae35590",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "tabaraniawsat",
+   "name": "المعجم الأوسط",
+   "author": "الإمام الطبراني (ت 360هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/tabaraniawsat/part-01.json",
+     "size_bytes": 12250252,
+     "sha256": "152298b9351140a81f5c421a040833d43701ea0571bc044b27c17ddcca78ba98",
+     "items": 37,
+     "titles": [
+      "باب الألف",
+      "باب الباء",
+      "باب التاء",
+      "باب الثاء",
+      "باب الجيم",
+      "باب الحاء",
+      "من اسمه الحسين",
+      "باب الخاء",
+      "باب الدال",
+      "باب الذال",
+      "باب الراء",
+      "باب الزاي",
+      "باب السين",
+      "باب الشين",
+      "باب الصاد",
+      "باب الطاء",
+      "باب العين",
+      "باب الغين",
+      "باب الفاء",
+      "باب القاف",
+      "باب الميم",
+      "باب النون",
+      "باب الواو",
+      "باب الهاء",
+      "باب الياء"
+     ]
+    }
+   ],
+   "size_bytes": 12250252,
+   "counts": {
+    "hadiths": 9477,
+    "kitabs": 25,
+    "babs": 167,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "tabaraniawsat:<n>"
+   },
+   "edition": "المعجم الأوسط للطبراني",
+   "title": "المعجم الأوسط",
+   "size": 12250252,
+   "files": [
+    {
+     "name": "tabaraniawsat.json",
+     "path": "hadith/tabaraniawsat/part-01.json",
+     "part": 1,
+     "size_bytes": 12250252,
+     "sha256": "152298b9351140a81f5c421a040833d43701ea0571bc044b27c17ddcca78ba98",
+     "items": 37
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "tabaranisaghir",
+   "name": "المعجم الصغير",
+   "author": "الإمام الطبراني (ت 360هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/tabaranisaghir/part-01.json",
+     "size_bytes": 1694488,
+     "sha256": "1e759c7a280eb0669fe3b537d8807f1253006d25a697e7bd5d978fb0f13d03bd",
+     "items": 13,
+     "titles": [
+      "باب الألف",
+      "باب الباء",
+      "باب التاء",
+      "باب الثاء",
+      "باب الجيم",
+      "باب الحاء",
+      "باب الخاء",
+      "باب الدال",
+      "باب الذال",
+      "باب الراء",
+      "باب الزاي",
+      "باب السين",
+      "باب الشين",
+      "باب الصاد",
+      "باب الضاد",
+      "باب الطاء",
+      "باب العين",
+      "باب الغين",
+      "باب الفاء",
+      "باب القاف",
+      "باب الكاف",
+      "باب اللام",
+      "باب الميم",
+      "باب النون",
+      "باب الواو",
+      "باب الهاء",
+      "باب الياء",
+      "وممن كتبت عنه بكنيته، ولم أقف على اسمه",
+      "وممن سمعت منه من النساء"
+     ]
+    }
+   ],
+   "size_bytes": 1694488,
+   "counts": {
+    "hadiths": 1192,
+    "kitabs": 29,
+    "babs": 154,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "tabaranisaghir:<n>"
+   },
+   "edition": "المعجم الصغير للطبراني",
+   "title": "المعجم الصغير",
+   "size": 1694488,
+   "files": [
+    {
+     "name": "tabaranisaghir.json",
+     "path": "hadith/tabaranisaghir/part-01.json",
+     "part": 1,
+     "size_bytes": 1694488,
+     "sha256": "1e759c7a280eb0669fe3b537d8807f1253006d25a697e7bd5d978fb0f13d03bd",
+     "items": 13
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "tayalisi",
+   "name": "مسند الطيالسي",
+   "author": "الإمام أبو داود الطيالسي (ت 204هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/tayalisi/part-01.json",
+     "size_bytes": 3026057,
+     "sha256": "99725094391c48028242cb4a0737793ed723f5e84a2f32fbcd8d8969522aa16b",
+     "items": 1438,
+     "titles": [
+      "أحاديث أبي بكر ﵁",
+      "أحاديث عمر بن الخطاب",
+      "أحاديث عثمان بن عفان ﵁",
+      "أحاديث علي بن أبي طالب ﵁",
+      "أحاديث الزبير بن العوام ﵁",
+      "أحاديث سعد بن أبي وقاص ﵁",
+      "أحاديث عبد الرحمن بن عوف ﵁",
+      "أحاديث أبي عبيدة بن الجراح ﵁",
+      "أحاديث طلحة بن عبيد الله ﵁",
+      "أحاديث سعيد بن زيد ﵁",
+      "ما أسند عبد الله بن مسعود ﵁",
+      "أحاديث حذيفة بن اليمان ﵀",
+      "أحاديث أبي ذر الغفاري ﵁",
+      "أحاديث أبي موسى الأشعري ﵀",
+      "أحاديث أبي بن كعب ﵀",
+      "أحاديث معاذ بن جبل ﵀",
+      "أحاديث عبادة بن الصامت ﵀",
+      "أحاديث أبي أيوب الأنصاري ﵀",
+      "أحاديث زيد بن ثابت ﵁",
+      "أحاديث أبي قتادة، عن النبي ﷺ",
+      "أبو مسعود البدري",
+      "أسامة بن زيد ﵀",
+      "عمار بن ياسر",
+      "سلمان ﵀",
+      "أحاديث جرير بن عبد الله البجلي",
+      "ما أسند زيد بن أرقم",
+      "ما أسند عن المغيرة بن شعبة",
+      "البراء بن عازب",
+      "جابر بن سمرة",
+      "النعمان بن بشير",
+      "بريدة بن حصيب الأسلمي",
+      "عبد الله بن أبي أوفى",
+      "عمران بن حصين",
+      "أبو بكرة",
+      "وما أسند عن سمرة بن جندب",
+      "وما أسند عن عبد الله بن المغفل ﵀",
+      "وما روي عن أبي برزة، واسمه نضلة بن عبيد",
+      "وما أسند عن معقل بن يسار",
+      "وما أسند عن جندب بن عبد الله ﵀",
+      "وما أسند عن عثمان بن أبي العاص"
+     ]
+    }
+   ],
+   "size_bytes": 3026057,
+   "counts": {
+    "hadiths": 2891,
+    "kitabs": 289,
+    "babs": 330,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "tayalisi:<n>"
+   },
+   "edition": "مسند أبي داود الطيالسي",
+   "title": "مسند الطيالسي",
+   "size": 3026057,
+   "files": [
+    {
+     "name": "tayalisi.json",
+     "path": "hadith/tayalisi/part-01.json",
+     "part": 1,
+     "size_bytes": 3026057,
+     "sha256": "99725094391c48028242cb4a0737793ed723f5e84a2f32fbcd8d8969522aa16b",
+     "items": 1438
+    }
+   ],
+   "pack": "hadith-extra-1.zip"
+  },
+  {
+   "id": "humaydi",
+   "name": "مسند الحميدي",
+   "author": "الإمام الحميدي (ت 219هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/humaydi/part-01.json",
+     "size_bytes": 1430636,
+     "sha256": "7d1f3721bb60c85e81b39bde35a022da6a0a73e09c3f3bf0b3256f3947873118",
+     "items": 1332,
+     "titles": [
+      "أحاديث أبي بكر الصديق ﵁ عن رسول الله ﷺ",
+      "أحاديث عمر بن الخطاب ﵁ عن رسول الله ﷺ",
+      "أحاديث عثمان بن عفان ﵁",
+      "أحاديث علي بن أبي طالب ﵁",
+      "أحاديث الزبير بن العوام ﵁",
+      "أحاديث عبد الرحمن بن عوف ﵁",
+      "أحاديث سعد بن أبي وقاص ﵁",
+      "أحاديث سعيد بن زيد بن عمرو بن نفيل العدوي ﵁",
+      "أحاديث أبي عبيدة بن الجراح ﵁",
+      "أحاديث عبد الله بن مسعود ﵁",
+      "أحاديث أبي ذر الغفاري ﵁",
+      "أحاديث عامر بن ربيعة ﵁",
+      "أحاديث عمار بن ياسر ﵁",
+      "حديث صهيب ﵁ عن رسول الله ﷺ",
+      "أحاديث بلال بن رباح ﵁ مؤذن رسول الله ﷺ",
+      "أحاديث خباب بن الأرت ﵁",
+      "أحاديث عائشة أم المؤمنين ﵂ عن رسول الله ﷺ",
+      "أحاديث حفصة بنت عمر بن الخطاب ﵂",
+      "أحاديث أم سلمة زوجة النبي ﷺ واسمها هند بنت أبي أمية المخزومي ﵂",
+      "أحاديث أم حبيبة بنت أبي سفيان زوج النبي ﷺ ﵂",
+      "حديث زينب بنت جحش الأسدية ﵂",
+      "أحاديث ميمونة بنت الحارث زوج النبي ﷺ ﵂",
+      "حديث جويرية بنت الحارث ﵂",
+      "أحاديث أسماء بنت أبي بكر الصديق ﵂",
+      "أحاديث أم كلثوم بنت عقبة بن أبي معيط ﵂",
+      "حديث أسماء بنت عميس ﵂",
+      "أحاديث أم هانئ بنت أبي طالب ﵂",
+      "أحاديث خولة بنت حكيم امرأة عثمان بن مظعون ﵂",
+      "أحاديث أم خالد بنت خالد بن سعيد بن العاص ﵂",
+      "حديث أم الفضل بنت الحارث ﵂",
+      "أحاديث أم أيوب ﵂",
+      "حديث أميمة بنت رقيقة نسيبة خديجة ﵂",
+      "حديث الربيع بنت معوذ ابن عفراء ﵂",
+      "أحاديث أم قيس بنت محصن الأسدية أسد خزيمة ﵂",
+      "أحاديث أم كرز الخزاعية ﵂",
+      "أحاديث أم حرام ﵂",
+      "حديث أم شريك ﵂",
+      "حديث بقيرة ﵂",
+      "حديث بسرة بنت صفوان ﵂",
+      "حديث خولة بنت قيس امرأة حمزة بن عبد المطلب ﵂"
+     ]
+    }
+   ],
+   "size_bytes": 1430636,
+   "counts": {
+    "hadiths": 1332,
+    "kitabs": 188,
+    "babs": 0,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "humaydi:<n>"
+   },
+   "edition": "مسند الحميدي",
+   "title": "مسند الحميدي",
+   "size": 1430636,
+   "files": [
+    {
+     "name": "humaydi.json",
+     "path": "hadith/humaydi/part-01.json",
+     "part": 1,
+     "size_bytes": 1430636,
+     "sha256": "7d1f3721bb60c85e81b39bde35a022da6a0a73e09c3f3bf0b3256f3947873118",
+     "items": 1332
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "ibnjarud",
+   "name": "المنتقى",
+   "author": "الإمام ابن الجارود (ت 307هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/ibnjarud/part-01.json",
+     "size_bytes": 1297088,
+     "sha256": "a0ede7e38ac15629445301a5d0e37eaccc1aa859950d932aec7151c5da54b87a",
+     "items": 0,
+     "titles": [
+      null
+     ]
+    }
+   ],
+   "size_bytes": 1297088,
+   "counts": {
+    "hadiths": 1199,
+    "kitabs": 1,
+    "babs": 166,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "ibnjarud:<n>"
+   },
+   "edition": "المنتقى - ابن الجارود - ت الحويني",
+   "title": "المنتقى",
+   "size": 1297088,
+   "files": [
+    {
+     "name": "ibnjarud.json",
+     "path": "hadith/ibnjarud/part-01.json",
+     "part": 1,
+     "size_bytes": 1297088,
+     "sha256": "a0ede7e38ac15629445301a5d0e37eaccc1aa859950d932aec7151c5da54b87a",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-extra-1.zip"
+  },
+  {
+   "id": "adabmufrad",
+   "name": "الأدب المفرد",
+   "author": "الإمام محمد بن إسماعيل البخاري (ت 256هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/adabmufrad/part-01.json",
+     "size_bytes": 1400710,
+     "sha256": "e694dac8b45ea1f6a4be13b94ac811b4ce9893f3f26c6eae6de53206fc7cb9e1",
+     "items": 0,
+     "titles": [
+      null
+     ]
+    }
+   ],
+   "size_bytes": 1400710,
+   "counts": {
+    "hadiths": 1324,
+    "kitabs": 1,
+    "babs": 645,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "adabmufrad:<n>"
+   },
+   "edition": "الأدب المفرد - ت عبد الباقي",
+   "title": "الأدب المفرد",
+   "size": 1400710,
+   "files": [
+    {
+     "name": "adabmufrad.json",
+     "path": "hadith/adabmufrad/part-01.json",
+     "part": 1,
+     "size_bytes": 1400710,
+     "sha256": "e694dac8b45ea1f6a4be13b94ac811b4ce9893f3f26c6eae6de53206fc7cb9e1",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-extra-1.zip"
+  },
+  {
+   "id": "tahawi",
+   "name": "شرح معاني الآثار",
+   "author": "الإمام أبو جعفر الطحاوي (ت 321هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/tahawi/part-01.json",
+     "size_bytes": 9985675,
+     "sha256": "a6a601c6713e7c129ab5f9fe3aeb2d59f3a4f5dbb3696957daf3560ffa7977e2",
+     "items": 90,
+     "titles": [
+      "كتاب الطهارة",
+      "كتاب الصلاة",
+      "كتاب الجنائز",
+      "كتاب الزكاة",
+      "كتاب الصيام",
+      "كتاب مناسك الحج",
+      "كتاب النكاح",
+      "كتاب الطلاق",
+      "كتاب العتاق",
+      "كتاب الأيمان والنذور",
+      "كتاب الحدود",
+      "كتاب الجنايات",
+      "كتاب السير",
+      "كتاب وجوه الفيء وخمس الغنائم",
+      "كتاب البيوع",
+      "كتاب الصرف",
+      "كتاب الهبة والصدقة",
+      "كتاب الرهن",
+      "كتاب المزارعة والمساقاة",
+      "كتاب الشفعة",
+      "كتاب الإجارات",
+      "كتاب القضاء والشهادات",
+      "كتاب الصيد والذبائح والأضاحي",
+      "كتاب الأشربة",
+      "كتاب الكراهة",
+      "كتاب الزيادات",
+      "كتاب الوصايا",
+      "كتاب الفرائض"
+     ]
+    }
+   ],
+   "size_bytes": 9985675,
+   "counts": {
+    "hadiths": 7434,
+    "kitabs": 28,
+    "babs": 334,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "tahawi:<n>"
+   },
+   "edition": "شرح معاني الآثار - ط مصر",
+   "title": "شرح معاني الآثار",
+   "size": 9985675,
+   "files": [
+    {
+     "name": "tahawi.json",
+     "path": "hadith/tahawi/part-01.json",
+     "part": 1,
+     "size_bytes": 9985675,
+     "sha256": "a6a601c6713e7c129ab5f9fe3aeb2d59f3a4f5dbb3696957daf3560ffa7977e2",
+     "items": 90
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "nasaikubra",
+   "name": "السنن الكبرى",
+   "author": "الإمام أبو عبد الرحمن النسائي (ت 303هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/nasaikubra/part-01.json",
+     "size_bytes": 12300458,
+     "sha256": "d320b4c6c0931d4f3d2a3c339ccbb47a83a987fe2329ee653859cb419871a8bd",
+     "items": 0,
+     "titles": [
+      "١ - كتاب الطهارة",
+      "٢ - كتاب الصلاة",
+      "كتاب السهو، ذكر ما ينقض الصلاة، وما لا ينقضها",
+      "كتاب المساجد",
+      "كتاب قيام الليل وتطوع النهار",
+      "كتاب الجمعة",
+      "كتاب صلاة العيدين",
+      "كتاب الاستسقاء",
+      "كتاب كسوف الشمس، والقمر",
+      "كتاب قصر الصلاة في السفر",
+      "٣ - كتاب الجنائز",
+      "٤ - كتاب الزكاة",
+      "٥ - كتاب الصيام",
+      "٦ - كتاب الاعتكاف",
+      "٧ - كتاب المحاربة",
+      "٨ - كتاب المناسك",
+      "٩ - كتاب الجهاد",
+      "١٠ - كتاب الخيل",
+      "١١ - كتاب قسم الخمس",
+      "١٢ - كتاب الضحايا",
+      "١٣ - كتاب العقيقة",
+      "١٤ - كتاب الفرع والعتيرة",
+      "١٥ - كتاب المزارعة",
+      "١٦ - كتاب الأيمان والنذور",
+      "كتاب النذور",
+      "١٧ - كتاب الصيد",
+      "١٨ - كتاب العتق",
+      "١٩ - كتاب الأشربة",
+      "٢٠ - كتاب الحد في الخمر",
+      "٢١ - كتاب النكاح",
+      "٢٢ - كتاب الطلاق",
+      "٢٣ - كتاب إحياء الموات",
+      "٢٤ - كتاب العارية والوديعة",
+      "٢٥ - كتاب الضوال",
+      "٢٦ - كتاب اللقطة",
+      "٢٧ - كتاب الركاز",
+      "٢٨ - كتاب العلم",
+      "٢٩ - كتاب القضاء",
+      "٣٠ - كتاب البيوع",
+      "٣١ - كتاب الفرائض"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "hadith/nasaikubra/part-02.json",
+     "size_bytes": 1414159,
+     "sha256": "9e9e39ac55dce1f78cf23b7e2aced971b61a35f24749e1b29781123de055d180",
+     "items": 291,
+     "titles": [
+      "٥٤ - كتاب التفسير",
+      "٥٥ - كتاب الشروط",
+      "٥٦ - كتاب الرقائق",
+      "٥٧ - كتاب المواعظ",
+      "كتاب الملائكة"
+     ]
+    }
+   ],
+   "size_bytes": 13714617,
+   "counts": {
+    "hadiths": 11972,
+    "kitabs": 69,
+    "babs": 4723,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "nasaikubra:<n>"
+   },
+   "edition": "السنن الكبرى - النسائي - ط الرسالة",
+   "title": "السنن الكبرى",
+   "size": 13714617,
+   "files": [
+    {
+     "name": "nasaikubra-part-01.json",
+     "path": "hadith/nasaikubra/part-01.json",
+     "part": 1,
+     "size_bytes": 12300458,
+     "sha256": "d320b4c6c0931d4f3d2a3c339ccbb47a83a987fe2329ee653859cb419871a8bd",
+     "items": 0
+    },
+    {
+     "name": "nasaikubra-part-02.json",
+     "path": "hadith/nasaikubra/part-02.json",
+     "part": 2,
+     "size_bytes": 1414159,
+     "sha256": "9e9e39ac55dce1f78cf23b7e2aced971b61a35f24749e1b29781123de055d180",
+     "items": 291
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "ibnabishaybah",
+   "name": "المصنف",
+   "author": "الإمام ابن أبي شيبة (ت 235هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/ibnabishaybah/part-01.json",
+     "size_bytes": 12001683,
+     "sha256": "7128cf0f608ad20490caf297747de5e8a0d2f63e1ff353f2dee09a373230ab53",
+     "items": 0,
+     "titles": [
+      "[١] [كتاب الطهارة]",
+      "[٢] (كتاب الأذان والإقامة)",
+      "[٣] [كتاب الصلوات]",
+      "[٤] [باب سجود التلاوة]",
+      "[٥] (سجود السهو والعمل في الصلاة)",
+      "[٦] [كتاب الجمعة]",
+      "[٧] [أول العيدين]",
+      "[٨] [كتاب صلاة التطوع والإمامة]",
+      "[٩] (كتاب الصيام)",
+      "[١٠] (كتاب الزكاة)",
+      "[١١] [كتاب الجنائز]",
+      "كتاب الأيمان والنذور والكفارات",
+      "[١١] [كتاب الحج]",
+      "[١٤] كتاب النكاح",
+      "[١٥] كتاب الطلاق",
+      "[١٣] (كتاب الجهاد)",
+      "[١٤] (كتاب الصيد)"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "hadith/ibnabishaybah/part-02.json",
+     "size_bytes": 12105309,
+     "sha256": "c6526ffdacd5784ebb5db856c9f39247e32f3521cb63e4b17fdd434d0d91d7c7",
+     "items": 143,
+     "titles": [
+      "[١٥] (كتاب البيوع والأقضية)",
+      "[١٩] كتاب الطب",
+      "[٢٠] كتاب الأشربة",
+      "[٢١] كتاب العقيقة",
+      "[٢٢] [كتاب الأطعمة]",
+      "[٢٣] (كتاب اللباس)",
+      "[٢٤] كتاب الأدب",
+      "[٢٥] كتاب الديات",
+      "[٢٦] كتاب الحدود",
+      "[٢٧] (كتاب أقضية رسول الله ﷺ)",
+      "[٢٨] كتاب الدعاء",
+      "[٢٩] كتاب فضائل القرآن",
+      "[٣٠] كتاب الإيمان",
+      "[٣١] (كتاب الرؤيا)",
+      "[٣٢] (كتاب الأمراء)",
+      "[٣٣] كتاب الوصايا",
+      "[٣٤] كتاب الفرائض",
+      "[٣٥] كتاب (الفضائل)",
+      "[٣٦] [كتاب السير]",
+      "[٣٧] (كتاب البعوث والسرايا)",
+      "[٣٨] كتاب التاريخ",
+      "[٣٩] (كتاب الجنة)",
+      "[٤٠] كتاب الزهد",
+      "[٤١] كتاب الأوائل",
+      "[٤٢] (كتاب الرد على أبي حنيفة)"
+     ]
+    },
+    {
+     "n": 3,
+     "file": "hadith/ibnabishaybah/part-03.json",
+     "size_bytes": 1949119,
+     "sha256": "30f92034a61529c3a5f7da51ebd227d3e1521b008d65d9160c667cea5f7f6e29",
+     "items": 0,
+     "titles": [
+      "[٤٣] كتاب المغازي",
+      "[٤٤] (كتاب الفتن)",
+      "[٤٥] (كتاب الجمل وصلى الله على سيدنا محمد النبي وآله)"
+     ]
+    }
+   ],
+   "size_bytes": 26056111,
+   "counts": {
+    "hadiths": 40757,
+    "kitabs": 45,
+    "babs": 5471,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "ibnabishaybah:<n>"
+   },
+   "edition": "المصنف - ابن أبي شيبة - ت الشثري",
+   "title": "المصنف",
+   "size": 26056111,
+   "files": [
+    {
+     "name": "ibnabishaybah-part-01.json",
+     "path": "hadith/ibnabishaybah/part-01.json",
+     "part": 1,
+     "size_bytes": 12001683,
+     "sha256": "7128cf0f608ad20490caf297747de5e8a0d2f63e1ff353f2dee09a373230ab53",
+     "items": 0
+    },
+    {
+     "name": "ibnabishaybah-part-02.json",
+     "path": "hadith/ibnabishaybah/part-02.json",
+     "part": 2,
+     "size_bytes": 12105309,
+     "sha256": "c6526ffdacd5784ebb5db856c9f39247e32f3521cb63e4b17fdd434d0d91d7c7",
+     "items": 143
+    },
+    {
+     "name": "ibnabishaybah-part-03.json",
+     "path": "hadith/ibnabishaybah/part-03.json",
+     "part": 3,
+     "size_bytes": 1949119,
+     "sha256": "30f92034a61529c3a5f7da51ebd227d3e1521b008d65d9160c667cea5f7f6e29",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "hakim",
+   "name": "المستدرك على الصحيحين",
+   "author": "الإمام الحاكم النيسابوري (ت 405هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/hakim/part-01.json",
+     "size_bytes": 12576531,
+     "sha256": "231c39f8f5c39bda11b8d4cf5eb8f720c5bb9f3d5656e27cdf11480f7c7a43d6",
+     "items": 3099,
+     "titles": [
+      "كتاب الإيمان",
+      "كتاب العلم",
+      "كتاب الطهارة",
+      "أول كتاب الصلاة",
+      "كتاب الجمعة",
+      "من كتاب صلاة العيدين",
+      "من كتاب الوتر",
+      "من كتاب صلاة التطوع",
+      "من كتاب السهو",
+      "من كتاب الاستسقاء",
+      "من كتاب الكسوف",
+      "من كتاب صلاة الخوف",
+      "من كتاب الجنائز",
+      "أول كتاب الزكاة",
+      "كتاب الصوم",
+      "أول كتاب المناسك",
+      "كتاب الدعاء والتسبيح والتكبير والتهليل والذكر",
+      "كتاب فضائل القرآن",
+      "كتاب البيوع",
+      "كتاب الجهاد",
+      "كتاب قسم الفيء",
+      "كتاب قتال أهل البغي وهو آخر الجهاد",
+      "كتاب النكاح",
+      "كتاب الطلاق",
+      "أول كتاب العتق",
+      "كتاب المكاتب",
+      "كتاب التفسير",
+      "من كتاب قراءات النبي ﷺ مما لم يخرجاه وقد صح سنده",
+      "[كتاب التفسير]",
+      "كتاب تواريخ المتقدمين من الأنبياء والمرسلين وذكر مناقبهم وأخبارهم مع الأمم على لسان سيدنا المصطفى صلى الله عليه وعليهم أجمعين",
+      "ذكر أخبار سيد المرسلين وخاتم النبيين",
+      "كتاب معرفة الصحابة ﵃",
+      "كتاب الأحكام",
+      "كتاب الأطعمة",
+      "كتاب البر والصلة",
+      "كتاب اللباس",
+      "كتاب الطب"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "hadith/hakim/part-02.json",
+     "size_bytes": 2315666,
+     "sha256": "d7b665fe374597ad320536827f33b2cab0fccc0229b35cfd1f53d0e6c2ac3a9f",
+     "items": 1254,
+     "titles": [
+      "كتاب الأضاحي",
+      "كتاب الذبائح",
+      "كتاب التوبة والإنابة",
+      "كتاب الأدب",
+      "كتاب الأيمان والنذور",
+      "كتاب النذور",
+      "كتاب الرقاق",
+      "كتاب الفرائض",
+      "كتاب الحدود",
+      "كتاب تعبير الرؤيا",
+      "كتاب الطب",
+      "كتاب الرقى والتمائم",
+      "كتاب الفتن",
+      "كتاب الأهوال"
+     ]
+    }
+   ],
+   "size_bytes": 14892197,
+   "counts": {
+    "hadiths": 9147,
+    "kitabs": 51,
+    "babs": 553,
+    "empty_dropped": 2
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "hakim:<n>"
+   },
+   "edition": "المستدرك على الصحيحين - ط الرسالة",
+   "title": "المستدرك على الصحيحين",
+   "size": 14892197,
+   "files": [
+    {
+     "name": "hakim-part-01.json",
+     "path": "hadith/hakim/part-01.json",
+     "part": 1,
+     "size_bytes": 12576531,
+     "sha256": "231c39f8f5c39bda11b8d4cf5eb8f720c5bb9f3d5656e27cdf11480f7c7a43d6",
+     "items": 3099
+    },
+    {
+     "name": "hakim-part-02.json",
+     "path": "hadith/hakim/part-02.json",
+     "part": 2,
+     "size_bytes": 2315666,
+     "sha256": "d7b665fe374597ad320536827f33b2cab0fccc0229b35cfd1f53d0e6c2ac3a9f",
+     "items": 1254
+    }
+   ],
+   "pack": "hadith-extra-1.zip"
+  },
+  {
+   "id": "daraqutni",
+   "name": "سنن الدارقطني",
+   "author": "الإمام الدارقطني (ت 385هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/daraqutni/part-01.json",
+     "size_bytes": 5292376,
+     "sha256": "afce87b9eb4f9b798c580f05dcb63c732fdba3ad3a815d3b81f564527ae5eb12",
+     "items": 0,
+     "titles": [
+      "١ - كتاب الطهارة",
+      "٢ - كتاب الحيض",
+      "٣ - كتاب الصلاة",
+      "٤ - كتاب الجمعة",
+      "٥ - كتاب الوتر",
+      "٦ - كتاب العيدين",
+      "٧ - كتاب الاستسقاء",
+      "٨ - كتاب الجنائز",
+      "٩ - كتاب الزكاة",
+      "١٠ - كتاب زكاة الفطر",
+      "١١ - كتاب الصيام",
+      "١٢ - كتاب الحج",
+      "١٣ - كتاب البيوع",
+      "١٤ - كتاب الحدود والديات وغيره",
+      "١٥ - كتاب النكاح",
+      "١٦ - كتاب الطلاق والخلع والإيلاء وغيره",
+      "١٧ - كتاب الفرائض",
+      "١٨ - كتاب السير",
+      "١٩ - كتاب المكاتب",
+      "٢٠ - كتاب النوادر",
+      "٢١ - كتاب الوصايا",
+      "٢٢ - كتاب الوكالة",
+      "٢٣ - خبر الواحد يوجب العمل",
+      "٢٤ - النذور",
+      "٢٥ - كتاب الرضاع",
+      "٢٦ - كتاب الأحباس",
+      "٢٧ - كتاب في الأقضية والأحكام وغير ذلك",
+      "٢٨ - كتاب الأشربة وغيرها",
+      "٢٩ - الصيد والذبائح والأطعمة وغير ذلك",
+      "٣٠ - كتاب السبق بين الخيل"
+     ]
+    }
+   ],
+   "size_bytes": 5292376,
+   "counts": {
+    "hadiths": 4825,
+    "kitabs": 30,
+    "babs": 261,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "daraqutni:<n>"
+   },
+   "edition": "سنن الدارقطني",
+   "title": "سنن الدارقطني",
+   "size": 5292376,
+   "files": [
+    {
+     "name": "daraqutni.json",
+     "path": "hadith/daraqutni/part-01.json",
+     "part": 1,
+     "size_bytes": 5292376,
+     "sha256": "afce87b9eb4f9b798c580f05dcb63c732fdba3ad3a815d3b81f564527ae5eb12",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-extra-1.zip"
+  },
+  {
+   "id": "ibnkhuzaymah",
+   "name": "صحيح ابن خزيمة",
+   "author": "الإمام ابن خزيمة (ت 311هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/ibnkhuzaymah/part-01.json",
+     "size_bytes": 4841077,
+     "sha256": "889f2c49d4f4934ea356c6c992afd3851994b8da240364cca7a3965d4d0a3ecf",
+     "items": 0,
+     "titles": [
+      "كتاب الوضوء «مختصر المختصر من المسند الصحيح، عن النبي ﷺ بنقل العدل عن العدل موصولا إليه ﷺ من غير قطع في أثناء الإسناد ولا جرح في ناقلي الأخبار التي نذكرها بمشيئة الله تعالى»",
+      "كتاب الصلاة «المختصر من المختصر من المسند الصحيح عن النبي ﷺ على الشرط الذي اشترطنا في كتاب الطهارة»",
+      "كتاب الإمامة في الصلاة، وما فيها من السنن مختصر من كتاب المسند",
+      "كتاب الجمعة المختصر من المختصر من المسند على الشرط الذي ذكرنا في أول الكتاب",
+      "كتاب الصيام «المختصر من المختصر من المسند عن النبي ﷺ على الشرط الذي ذكرنا بنقل العدل عن العدل موصولا إليه ﷺ، من غير قطع في الإسناد، ولا جرح في ناقلي الأخبار إلا ما نذكر أن في القلب من بعض الأخبار شيء، إما لشك في سماع",
+      "كتاب الزكاة المختصر من المختصر من المسند على الشريطة التي ذكرتها في أول الكتاب",
+      "كتاب المناسك «المختصر من المختصر من المسند عن النبي ﷺ على الشرط الذي ذكرنا في أول كتاب الطهارة»"
+     ]
+    }
+   ],
+   "size_bytes": 4841077,
+   "counts": {
+    "hadiths": 3066,
+    "kitabs": 7,
+    "babs": 2141,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "ibnkhuzaymah:<n>"
+   },
+   "edition": "صحيح ابن خزيمة",
+   "title": "صحيح ابن خزيمة",
+   "size": 4841077,
+   "files": [
+    {
+     "name": "ibnkhuzaymah.json",
+     "path": "hadith/ibnkhuzaymah/part-01.json",
+     "part": 1,
+     "size_bytes": 4841077,
+     "sha256": "889f2c49d4f4934ea356c6c992afd3851994b8da240364cca7a3965d4d0a3ecf",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-extra-1.zip"
+  },
+  {
+   "id": "ibnhibban",
+   "name": "الإحسان في تقريب صحيح ابن حبان",
+   "author": "الإمام ابن حبان (ت 354هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/ibnhibban/part-01.json",
+     "size_bytes": 12178972,
+     "sha256": "e5317d02499b87329e4797eb48233370b9e51be2c8723b062a324822c834afdb",
+     "items": 3,
+     "titles": [
+      "[المقدمة]",
+      "كتاب الوحي",
+      "كتاب الإسراء",
+      "كتاب العلم",
+      "كتاب الإيمان",
+      "كتاب البر والإحسان",
+      "كتاب الرقائق",
+      "كتاب الطهارة",
+      "كتاب الصلاة",
+      "كتاب الجنائز",
+      "تتمة كتاب الصلاة",
+      "كتاب الزكاة",
+      "كتاب الصوم",
+      "كتاب الحج",
+      "كتاب النكاح",
+      "كتاب الرضاع",
+      "كتاب الطلاق",
+      "كتاب الظهار",
+      "كتاب العتق",
+      "كتاب الأيمان",
+      "كتاب النذور",
+      "كتاب الحدود",
+      "كتاب السير",
+      "كتاب اللقطة",
+      "كتاب الوقف",
+      "كتاب البيوع",
+      "كتاب القضاء",
+      "كتاب العارية",
+      "كتاب الهبة",
+      "كتاب الرقبي والعمري",
+      "كتاب الإجارة",
+      "كتاب الغصب",
+      "كتاب الشفعة",
+      "كتاب المزارعة",
+      "كتاب إحياء الموات",
+      "كتاب الأطعمة",
+      "كتاب الأشربة",
+      "كتاب اللباس وآدابه",
+      "كتاب الزينة والتطييب",
+      "كتاب الحظر والإباحة"
+     ]
+    }
+   ],
+   "size_bytes": 12178972,
+   "counts": {
+    "hadiths": 7399,
+    "kitabs": 56,
+    "babs": 7039,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "ibnhibban:<n>"
+   },
+   "edition": "الإحسان في تقريب صحيح ابن حبان",
+   "title": "الإحسان في تقريب صحيح ابن حبان",
+   "size": 12178972,
+   "files": [
+    {
+     "name": "ibnhibban.json",
+     "path": "hadith/ibnhibban/part-01.json",
+     "part": 1,
+     "size_bytes": 12178972,
+     "sha256": "e5317d02499b87329e4797eb48233370b9e51be2c8723b062a324822c834afdb",
+     "items": 3
+    }
+   ],
+   "pack": "hadith-extra-1.zip"
+  },
+  {
+   "id": "abdurrazzaq",
+   "name": "المصنف",
+   "author": "الإمام عبد الرزاق الصنعاني (ت 211هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/abdurrazzaq/part-01.json",
+     "size_bytes": 12562792,
+     "sha256": "2419a4dd553aa69ef74b6a2476f66e923e2288996c6a7e8c5152309112b9bbe6",
+     "items": 4,
+     "titles": [
+      "١ - كتاب الطهارة",
+      "٢ - كتاب الحيض",
+      "٣ - كتاب الصلاة",
+      "٤ - كتاب الجمعة",
+      "٥ - كتاب صلاة العيدين",
+      "٦ - كتاب فضائل القرآن",
+      "٧ - كتاب الجنائز",
+      "٨ - كتاب الزكاة",
+      "٩ - كتاب الصيام",
+      "١٠ - كتاب العقيقة",
+      "١١ - كتاب الاعتكاف",
+      "١٢ - كتاب المناسك",
+      "١٣ - كتاب الجهاد",
+      "١٤ - كتاب المغازي",
+      "١٥ - كتاب أهل الكتاب",
+      "١٦ - كتاب النكاح",
+      "١٧ - كتاب الطلاق",
+      "١٨ - كتاب البيوع",
+      "١٩ - كتاب الشهادات",
+      "٢٠ - كتاب المكاتب",
+      "٢١ - كتاب الأيمان والنذور",
+      "٢٢ - كتاب الولاء"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "hadith/abdurrazzaq/part-02.json",
+     "size_bytes": 2358143,
+     "sha256": "beac43943cb6bd0e3ea854ed0627ba3457fcfd649fb93abe9bbbabb3ea86d8aa",
+     "items": 87,
+     "titles": [
+      "٢٣ - كتاب الوصايا",
+      "٢٤ - كتاب المواهب",
+      "٢٥ - كتاب الصدقة",
+      "٢٦ - كتاب المدبر",
+      "٢٧ - كتاب الأشربة",
+      "٢٨ - كتاب العقول",
+      "٢٩ - كتاب اللقطة",
+      "٣٠ - كتاب الفرائض",
+      "٣١ - كتاب أهل الكتابين"
+     ]
+    }
+   ],
+   "size_bytes": 14920935,
+   "counts": {
+    "hadiths": 19400,
+    "kitabs": 31,
+    "babs": 2216,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "abdurrazzaq:<n>"
+   },
+   "edition": "المصنف - عبد الرزاق - ت الأعظمي",
+   "title": "المصنف",
+   "size": 14920935,
+   "files": [
+    {
+     "name": "abdurrazzaq-part-01.json",
+     "path": "hadith/abdurrazzaq/part-01.json",
+     "part": 1,
+     "size_bytes": 12562792,
+     "sha256": "2419a4dd553aa69ef74b6a2476f66e923e2288996c6a7e8c5152309112b9bbe6",
+     "items": 4
+    },
+    {
+     "name": "abdurrazzaq-part-02.json",
+     "path": "hadith/abdurrazzaq/part-02.json",
+     "part": 2,
+     "size_bytes": 2358143,
+     "sha256": "beac43943cb6bd0e3ea854ed0627ba3457fcfd649fb93abe9bbbabb3ea86d8aa",
+     "items": 87
+    }
+   ],
+   "pack": "hadith-extra-1.zip"
+  },
+  {
+   "id": "bayhaqi",
+   "name": "السنن الكبرى",
+   "author": "الإمام البيهقي (ت 458هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/bayhaqi/part-01.json",
+     "size_bytes": 11996555,
+     "sha256": "12315a8454508d49b2f165c188b2df3a3acd79c66f2aed95fd317b924d5a494f",
+     "items": 11,
+     "titles": [
+      "كتاب الطهارة",
+      "كتاب الحيض",
+      "كتاب الصلاة",
+      "كتاب الجمعة",
+      "كتاب صلاة الخوف",
+      "كتاب صلاة العيدين",
+      "كتاب صلاة الخسوف",
+      "كتاب صلاة الاستسقاء",
+      "كتاب الجنائز"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "hadith/bayhaqi/part-02.json",
+     "size_bytes": 12569971,
+     "sha256": "095bc19884c1330528fdd32b5babeb62eafd7ee54e5d521af13007b019bc1740",
+     "items": 11,
+     "titles": [
+      "كتاب الزكاة",
+      "كتاب الصوم",
+      "كتاب الحج",
+      "كتاب البيوع",
+      "كتاب الرهن",
+      "كتاب التفليس",
+      "كتاب الحجر",
+      "كتاب الصلح",
+      "كتاب الحوالة",
+      "كتاب الضمان",
+      "كتاب الشركة",
+      "كتاب الوكالة",
+      "كتاب الإقرار",
+      "كتاب العارية",
+      "كتاب الغصب",
+      "كتاب الشفعة",
+      "كتاب القراض",
+      "كتاب المساقاة",
+      "كتاب الإجارة",
+      "كتاب المزارعة",
+      "كتاب إحياء الموات",
+      "كتاب الهبات",
+      "كتاب اللقطة",
+      "كتاب الفرائض",
+      "كتاب الوصايا",
+      "كتاب الوديعة",
+      "كتاب قسم الفيء والغنيمة",
+      "كتاب قسم الصدقات",
+      "كتاب النكاح",
+      "كتاب الصداق",
+      "كتاب القسم والنشوز"
+     ]
+    },
+    {
+     "n": 3,
+     "file": "hadith/bayhaqi/part-03.json",
+     "size_bytes": 11764796,
+     "sha256": "321f022ca8258c367c8f477340abd51c2b741c5308030a11178a66f980c92630",
+     "items": 39,
+     "titles": [
+      "كتاب الخلع والطلاق",
+      "كتاب الرجعة",
+      "كتاب الإيلاء",
+      "كتاب الظهار",
+      "كتاب اللعان",
+      "كتاب العدد",
+      "كتاب الرضاع",
+      "كتاب النفقات",
+      "كتاب الديات",
+      "كتاب القسامة",
+      "كتاب قتال أهل البغي",
+      "كتاب المرتد",
+      "كتاب الحدود",
+      "كتاب السرقة",
+      "كتاب الأشربة والحد فيها",
+      "كتاب السير",
+      "كتاب الجزية",
+      "كتاب الصيد والذبائح",
+      "كتاب الضحايا",
+      "كتاب السبق والرمى",
+      "كتاب الأيمان",
+      "كتاب النذور",
+      "كتاب أدب القاضى",
+      "كتاب الشهادات",
+      "كتاب الدعوى والبينات",
+      "كتاب العتق",
+      "كتاب الولاء",
+      "كتاب المدبر",
+      "كتاب المكاتب",
+      "كتاب عتق أمهات الأولاد"
+     ]
+    }
+   ],
+   "size_bytes": 36331322,
+   "counts": {
+    "hadiths": 21846,
+    "kitabs": 70,
+    "babs": 4232,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "bayhaqi:<n>"
+   },
+   "edition": "السنن الكبرى - البيهقي - ت التركي",
+   "title": "السنن الكبرى",
+   "size": 36331322,
+   "files": [
+    {
+     "name": "bayhaqi-part-01.json",
+     "path": "hadith/bayhaqi/part-01.json",
+     "part": 1,
+     "size_bytes": 11996555,
+     "sha256": "12315a8454508d49b2f165c188b2df3a3acd79c66f2aed95fd317b924d5a494f",
+     "items": 11
+    },
+    {
+     "name": "bayhaqi-part-02.json",
+     "path": "hadith/bayhaqi/part-02.json",
+     "part": 2,
+     "size_bytes": 12569971,
+     "sha256": "095bc19884c1330528fdd32b5babeb62eafd7ee54e5d521af13007b019bc1740",
+     "items": 11
+    },
+    {
+     "name": "bayhaqi-part-03.json",
+     "path": "hadith/bayhaqi/part-03.json",
+     "part": 3,
+     "size_bytes": 11764796,
+     "sha256": "321f022ca8258c367c8f477340abd51c2b741c5308030a11178a66f980c92630",
+     "items": 39
+    }
+   ],
+   "pack": "hadith-extra-1.zip"
+  },
+  {
+   "id": "abuyala",
+   "name": "مسند أبي يعلى",
+   "author": "الإمام أبو يعلى الموصلي (ت 307هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/abuyala/part-01.json",
+     "size_bytes": 7989619,
+     "sha256": "20e3b6876570ca30c934997ba1704ef0b2feca979fbc3b69856fe3e30e37dcea",
+     "items": 5474,
+     "titles": [
+      "١ - مسند أبي بكر الصديق ﵁",
+      "٢ - مسند عمر بن الخطاب ﵁",
+      "٣ - مسند علي بن أبي طالب ﵁",
+      "٤ - مسند طلحة بن عبيد الله",
+      "٥ - من مسند الزبير بن العوام",
+      "٦ - مسند سعد بن أبي وقاص",
+      "٧ - من مسند عبد الرحمن بن عوف",
+      "٨ - مسند أبي عبيدة بن الجراح",
+      "٩ - من مسند أبي جحيفة",
+      "١٠ - مسند أبي الطفيل",
+      "١١ - بقية من مسند عبد الله بن أنيس",
+      "١٢ - مسند خفاف بن إيماء الغفاري",
+      "١٣ - مسند عقبة مولى جبر بن عتيك",
+      "١٤ - مسند يزيد بن أسد",
+      "١٥ - سلمة الهمداني",
+      "١٦ - مسند عبد الله بن بحينة",
+      "١٧ - ما أسند جهجاه الغفاري",
+      "١٨ - ما أسند جارود العبدي",
+      "١٩ - رجل من أصحاب النبي ﷺ",
+      "٢٠ - سلمة بن قيصر، عن النبي ﷺ",
+      "٢١ - أبو أبي عمرة",
+      "٢٢ - جد خالد عن النبي ﷺ",
+      "٢٣ - ما أسند خرشة عن النبي ﷺ",
+      "٢٤ - خالد بن عدي الجهني عن النبي ﷺ",
+      "٢٥ - أبو مالك أو ابن مالك عن النبي ﷺ",
+      "٢٦ - أبو عزة",
+      "٢٧ - قدامة بن عبد الله",
+      "٢٨ - أبو ليلى عن النبي ﷺ",
+      "٢٩ - ما أسند عبد الرحمن بن حسنة الجهني",
+      "٣٠ - قيس بن أبي غرزة، عن النبي ﷺ",
+      "٣١ - بشير السلمي، عن النبي ﷺ",
+      "٣٢ - عبد الرحمن بن عثمان التيمي، عن النبي ﷺ",
+      "٣٣ - أبو عبد الرحمن الجهني، عن النبي ﷺ",
+      "٣٤ - يزيد بن ثابت، عن النبي ﷺ",
+      "٣٥ - سبرة بن معبد الجهني، عن النبي ﷺ",
+      "٣٦ - الأسود بن سريع، عن النبي ﷺ",
+      "٣٧ - أبو لبيبة، عن النبي ﷺ",
+      "٣٨ - رجل عن النبي ﷺ",
+      "٣٩ - أسيد بن حضير، عن النبي ﷺ",
+      "٤٠ - عروة بن مضرس"
+     ]
+    }
+   ],
+   "size_bytes": 7989619,
+   "counts": {
+    "hadiths": 7565,
+    "kitabs": 211,
+    "babs": 44,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "abuyala:<n>"
+   },
+   "edition": "مسند أبي يعلى - ت حسين أسد",
+   "title": "مسند أبي يعلى",
+   "size": 7989619,
+   "files": [
+    {
+     "name": "abuyala.json",
+     "path": "hadith/abuyala/part-01.json",
+     "part": 1,
+     "size_bytes": 7989619,
+     "sha256": "20e3b6876570ca30c934997ba1704ef0b2feca979fbc3b69856fe3e30e37dcea",
+     "items": 5474
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "bazzar",
+   "name": "مسند البزار",
+   "author": "الإمام البزار (ت 292هـ)",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/bazzar/part-01.json",
+     "size_bytes": 12181994,
+     "sha256": "56ad9b8c1b5fcf7e6c6a5721e91910eae6bba6a142159f4b3a532f10bc8dc3e9",
+     "items": 4,
+     "titles": [
+      "مسند أبي بكر الصديق ﵁",
+      "مسند عمر بن الخطاب ﵁",
+      "مسند عثمان بن عفان ﵁",
+      "مسند علي بن أبي طالب",
+      "مسند طلحة بن عبيد الله ﵁، أول العاشر، أول حديث طلحة بن عبيد الله",
+      "مسند عبد الرحمن بن عوف ﵁",
+      "مسند سعد بن أبي وقاص ﵁",
+      "مسند أبي عبيدة بن الجراح عن النبي ﷺ",
+      "مسند حمزة بن عبد المطلب ﵁",
+      "مسند العباس بن عبد المطلب ﵁",
+      "مسند جعفر بن أبي طالب ﵁",
+      "مسند زيد بن حارثة ﵁",
+      "مسند الحسن بن علي ﵄",
+      "مسند الحسين بن علي ﵄",
+      "مسند بلال بن رباح ﵁",
+      "مسند عمار بن ياسر ﵁",
+      "مسند عبد الله بن مسعود ﵁",
+      "مسند صهيب بن سنان، عن النبي ﷺ",
+      "مسند المقداد بن عمرو بن الأسود يكنى أبا معبد",
+      "مسند خباب بن الأرت، عن النبي ﷺ",
+      "مسند الفضل بن عباس عن النبي ﷺ",
+      "مسند عقيل بن أبي طالب، عن النبي ﷺ",
+      "مسند نوفل بن الحارث بن عبد المطلب، عن النبي ﷺ",
+      "مسند عبد الله بن الحارث بن عبد المطلب، عن رسول الله ﷺ",
+      "مسند المطلب بن ربيعة ﵁",
+      "مسند عبد الله بن جعفر، عن النبي ﷺ",
+      "مسند عبد الرحمن بن أبي بكر الصديق ﵄",
+      "مسند عبد الرحمن بن سمرة",
+      "مسند أبي أسيد ﵁",
+      "مسند أبي اليسر ﵁",
+      "مسند سهل بن أبي حثمة ﵁",
+      "مسند عمرو بن الحمق ﵁",
+      "مسند عبد الله بن بحينة",
+      "مسند رويفع بن ثابت ﵁",
+      "مسند عثمان بن أبي العاص ﵁",
+      "مسند أسامة بن عمير والد أبي المليح ﵁",
+      "مسند عبد الله بن عمرو بن العاص ﵄",
+      "مسند سلمان الفارسي ﵁",
+      "مسند أسامة بن زيد",
+      "مسند معاذ بن جبل ﵁"
+     ]
+    }
+   ],
+   "size_bytes": 12181994,
+   "counts": {
+    "hadiths": 10444,
+    "kitabs": 90,
+    "babs": 932,
+    "empty_dropped": 0
+   },
+   "source": {
+    "name": "open-hadith-data (samt-qa)",
+    "url": "https://github.com/samt-qa/open-hadith-data",
+    "license": "بنية السجلات والتوثيق CC BY 4.0؛ متون الأحاديث وأسانيدها ملك عام (نصوص تراثية)",
+    "license_url": "https://github.com/samt-qa/open-hadith-data/blob/main/LICENSE-DATA.md",
+    "version": "0.1.0 (2026-11-21)",
+    "retrieved_at": "2026-12-24",
+    "record_ids": "bazzar:<n>"
+   },
+   "edition": "مسند البزار = البحر الزخار",
+   "title": "مسند البزار",
+   "size": 12181994,
+   "files": [
+    {
+     "name": "bazzar.json",
+     "path": "hadith/bazzar/part-01.json",
+     "part": 1,
+     "size_bytes": 12181994,
+     "sha256": "56ad9b8c1b5fcf7e6c6a5721e91910eae6bba6a142159f4b3a532f10bc8dc3e9",
+     "items": 4
+    }
+   ],
+   "pack": "hadith-extra-1.zip"
+  },
+  {
+   "id": "nawawi40",
+   "name": "الأربعون النووية",
+   "author": "الإمام يحيى بن شرف النووي (ت 676هـ)",
+   "kind": "hadith",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/nawawi40/part-01.json",
+     "size_bytes": 44250,
+     "sha256": "7d8f6c941358d78d3b135826474a3b793cf7b5cfc99642ba38f6814b1d10e8aa",
+     "items": 42,
+     "titles": [
+      "الأربعون النووية"
+     ]
+    }
+   ],
+   "size_bytes": 44250,
+   "counts": {
+    "hadiths": 42,
+    "kitabs": 1,
+    "babs": 0
+   },
+   "source": {
+    "name": "fawazahmed0/hadith-api",
+    "url": "https://github.com/fawazahmed0/hadith-api",
+    "license": "Unlicense (public domain)",
+    "license_url": "https://github.com/fawazahmed0/hadith-api/blob/1/LICENSE",
+    "version": "1",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "الأربعون النووية",
+   "size": 44250,
+   "files": [
+    {
+     "name": "nawawi40.json",
+     "path": "hadith/nawawi40/part-01.json",
+     "part": 1,
+     "size_bytes": 44250,
+     "sha256": "7d8f6c941358d78d3b135826474a3b793cf7b5cfc99642ba38f6814b1d10e8aa",
+     "items": 42
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "qudsi40",
+   "name": "الأحاديث القدسية (الأربعون القدسية)",
+   "author": "",
+   "kind": "hadith",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "hadith/qudsi40/part-01.json",
+     "size_bytes": 50392,
+     "sha256": "e4faa519efca24d33f69f87d49b682a0dd42d024367063e5dcd5421dcc88e37b",
+     "items": 40,
+     "titles": [
+      "الأحاديث القدسية (الأربعون القدسية)"
+     ]
+    }
+   ],
+   "size_bytes": 50392,
+   "counts": {
+    "hadiths": 40,
+    "kitabs": 1,
+    "babs": 0
+   },
+   "source": {
+    "name": "fawazahmed0/hadith-api",
+    "url": "https://github.com/fawazahmed0/hadith-api",
+    "license": "Unlicense (public domain)",
+    "license_url": "https://github.com/fawazahmed0/hadith-api/blob/1/LICENSE",
+    "version": "1",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "الأحاديث القدسية (الأربعون القدسية)",
+   "size": 50392,
+   "files": [
+    {
+     "name": "qudsi40.json",
+     "path": "hadith/qudsi40/part-01.json",
+     "part": 1,
+     "size_bytes": 50392,
+     "sha256": "e4faa519efca24d33f69f87d49b682a0dd42d024367063e5dcd5421dcc88e37b",
+     "items": 40
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "tafsir-ibn-kathir",
+   "name": "تفسير القرآن العظيم",
+   "author": "ابن كثير",
+   "kind": "tafsir",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "tafsir/tafsir-ibn-kathir/part-01.json",
+     "size_bytes": 12408157,
+     "sha256": "717b9a1702a62a032907b114d0d46d6c248ab1def6edd58c6594239a617d5ec3",
+     "items": 757,
+     "titles": [
+      "سورة الفاتحة",
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة المائدة",
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة يونس",
+      "سورة هود",
+      "سورة يوسف",
+      "سورة الرعد",
+      "سورة إبراهيم",
+      "سورة الحجر"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "tafsir/tafsir-ibn-kathir/part-02.json",
+     "size_bytes": 12567951,
+     "sha256": "3db05ff2577c99c53296e3d062641733dc923192a20d18b67632d7801eb24eef",
+     "items": 897,
+     "titles": [
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة الكهف",
+      "سورة مريم",
+      "سورة طه",
+      "سورة الأنبياء",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة الشعراء",
+      "سورة النمل",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة الروم",
+      "سورة لقمان",
+      "سورة السجدة",
+      "سورة الأحزاب",
+      "سورة سبأ",
+      "سورة فاطر",
+      "سورة يس",
+      "سورة الصافات",
+      "سورة ص",
+      "سورة الزمر",
+      "سورة غافر",
+      "سورة فصلت",
+      "سورة الشورى",
+      "سورة الزخرف",
+      "سورة الدخان",
+      "سورة الجاثية",
+      "سورة الأحقاف",
+      "سورة محمد",
+      "سورة الفتح",
+      "سورة الحجرات",
+      "سورة ق",
+      "سورة الذاريات",
+      "سورة الطور",
+      "سورة النجم",
+      "سورة القمر",
+      "سورة الرحمن"
+     ]
+    },
+    {
+     "n": 3,
+     "file": "tafsir/tafsir-ibn-kathir/part-03.json",
+     "size_bytes": 1134165,
+     "sha256": "a168b9a1836ce709b32c04bf6ff3e541c8453d04c0254e616a340fa324cddec8",
+     "items": 2,
+     "titles": [
+      "سورة الفلق",
+      "سورة الناس"
+     ]
+    }
+   ],
+   "size_bytes": 26110273,
+   "counts": {
+    "ayahs_covered": 6228,
+    "passages": 1656,
+    "surahs": 114,
+    "empty_skipped": 0
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "تفسير القرآن العظيم",
+   "size": 26110273,
+   "files": [
+    {
+     "name": "tafsir-ibn-kathir-part-01.json",
+     "path": "tafsir/tafsir-ibn-kathir/part-01.json",
+     "part": 1,
+     "size_bytes": 12408157,
+     "sha256": "717b9a1702a62a032907b114d0d46d6c248ab1def6edd58c6594239a617d5ec3",
+     "items": 757
+    },
+    {
+     "name": "tafsir-ibn-kathir-part-02.json",
+     "path": "tafsir/tafsir-ibn-kathir/part-02.json",
+     "part": 2,
+     "size_bytes": 12567951,
+     "sha256": "3db05ff2577c99c53296e3d062641733dc923192a20d18b67632d7801eb24eef",
+     "items": 897
+    },
+    {
+     "name": "tafsir-ibn-kathir-part-03.json",
+     "path": "tafsir/tafsir-ibn-kathir/part-03.json",
+     "part": 3,
+     "size_bytes": 1134165,
+     "sha256": "a168b9a1836ce709b32c04bf6ff3e541c8453d04c0254e616a340fa324cddec8",
+     "items": 2
+    }
+   ],
+   "pack": "tafsir-2.zip"
+  },
+  {
+   "id": "tafsir-al-tabari",
+   "name": "جامع البيان في تأويل آي القرآن",
+   "author": "ابن جرير الطبري",
+   "kind": "tafsir",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "tafsir/tafsir-al-tabari/part-01.json",
+     "size_bytes": 10173044,
+     "sha256": "b7fdde3f97451d40a198f2e4d07237f0eac928dd4d1d27ad2bff1540c31c01f8",
+     "items": 471,
+     "titles": [
+      "سورة الفاتحة",
+      "سورة البقرة",
+      "سورة آل عمران"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "tafsir/tafsir-al-tabari/part-02.json",
+     "size_bytes": 12505181,
+     "sha256": "faf43a41866da41160984ab5a96f9d60679f81622f177b82d62782b877969963",
+     "items": 1095,
+     "titles": [
+      "سورة النساء",
+      "سورة المائدة",
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة يونس",
+      "سورة هود",
+      "سورة يوسف"
+     ]
+    },
+    {
+     "n": 3,
+     "file": "tafsir/tafsir-al-tabari/part-03.json",
+     "size_bytes": 12561265,
+     "sha256": "60e5fef429febf240eb1d68776c3a30f0320b032362421b5900703ea00dce85d",
+     "items": 1849,
+     "titles": [
+      "سورة الرعد",
+      "سورة إبراهيم",
+      "سورة الحجر",
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة الكهف",
+      "سورة مريم",
+      "سورة طه",
+      "سورة الأنبياء",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة الشعراء",
+      "سورة النمل",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة الروم",
+      "سورة لقمان",
+      "سورة السجدة",
+      "سورة الأحزاب",
+      "سورة سبأ",
+      "سورة فاطر",
+      "سورة يس",
+      "سورة الصافات",
+      "سورة ص",
+      "سورة الزمر",
+      "سورة غافر",
+      "سورة فصلت",
+      "سورة الشورى",
+      "سورة الزخرف",
+      "سورة الدخان",
+      "سورة الجاثية",
+      "سورة الأحقاف",
+      "سورة محمد",
+      "سورة الفتح",
+      "سورة الحجرات",
+      "سورة ق",
+      "سورة الذاريات",
+      "سورة الطور"
+     ]
+    },
+    {
+     "n": 4,
+     "file": "tafsir/tafsir-al-tabari/part-04.json",
+     "size_bytes": 3420577,
+     "sha256": "ac39dbea7b33d7a9391675de405c1c074ae5855e6e4ba337822e34c33426ef58",
+     "items": 316,
+     "titles": [
+      "سورة الممتحنة",
+      "سورة الصف",
+      "سورة الجمعة",
+      "سورة المنافقون",
+      "سورة التغابن",
+      "سورة الطلاق",
+      "سورة التحريم",
+      "سورة الملك",
+      "سورة القلم",
+      "سورة الحاقة",
+      "سورة المعارج",
+      "سورة نوح",
+      "سورة الجن",
+      "سورة المزمل",
+      "سورة المدثر",
+      "سورة القيامة",
+      "سورة الإنسان",
+      "سورة المرسلات",
+      "سورة النبأ",
+      "سورة النازعات",
+      "سورة عبس",
+      "سورة التكوير",
+      "سورة الإنفطار",
+      "سورة المطففين",
+      "سورة الإنشقاق",
+      "سورة البروج",
+      "سورة الطارق",
+      "سورة الأعلى",
+      "سورة الغاشية",
+      "سورة الفجر",
+      "سورة البلد",
+      "سورة الشمس",
+      "سورة الليل",
+      "سورة الضحى",
+      "سورة الشرح",
+      "سورة التين",
+      "سورة العلق",
+      "سورة القدر",
+      "سورة البينة",
+      "سورة الزلزلة"
+     ]
+    }
+   ],
+   "size_bytes": 38660067,
+   "counts": {
+    "ayahs_covered": 6236,
+    "passages": 3731,
+    "surahs": 114,
+    "empty_skipped": 0
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "جامع البيان في تأويل آي القرآن",
+   "size": 38660067,
+   "files": [
+    {
+     "name": "tafsir-al-tabari-part-01.json",
+     "path": "tafsir/tafsir-al-tabari/part-01.json",
+     "part": 1,
+     "size_bytes": 10173044,
+     "sha256": "b7fdde3f97451d40a198f2e4d07237f0eac928dd4d1d27ad2bff1540c31c01f8",
+     "items": 471
+    },
+    {
+     "name": "tafsir-al-tabari-part-02.json",
+     "path": "tafsir/tafsir-al-tabari/part-02.json",
+     "part": 2,
+     "size_bytes": 12505181,
+     "sha256": "faf43a41866da41160984ab5a96f9d60679f81622f177b82d62782b877969963",
+     "items": 1095
+    },
+    {
+     "name": "tafsir-al-tabari-part-03.json",
+     "path": "tafsir/tafsir-al-tabari/part-03.json",
+     "part": 3,
+     "size_bytes": 12561265,
+     "sha256": "60e5fef429febf240eb1d68776c3a30f0320b032362421b5900703ea00dce85d",
+     "items": 1849
+    },
+    {
+     "name": "tafsir-al-tabari-part-04.json",
+     "path": "tafsir/tafsir-al-tabari/part-04.json",
+     "part": 4,
+     "size_bytes": 3420577,
+     "sha256": "ac39dbea7b33d7a9391675de405c1c074ae5855e6e4ba337822e34c33426ef58",
+     "items": 316
+    }
+   ],
+   "pack": "tafsir-1.zip"
+  },
+  {
+   "id": "tafsir-al-qurtubi",
+   "name": "الجامع لأحكام القرآن",
+   "author": "القرطبي",
+   "kind": "tafsir",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "tafsir/tafsir-al-qurtubi/part-01.json",
+     "size_bytes": 11948097,
+     "sha256": "cb1aa418cf901bd542ad42a5b11aaf4f9cb527b8be4768665a50308a60d50546",
+     "items": 638,
+     "titles": [
+      "سورة الفاتحة",
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة المائدة"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "tafsir/tafsir-al-qurtubi/part-02.json",
+     "size_bytes": 12297222,
+     "sha256": "9135545b95ac9a110d44bc9e5150742c5969f20ea8fd1233a1a43b50b6b14f37",
+     "items": 1314,
+     "titles": [
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة يونس",
+      "سورة هود",
+      "سورة يوسف",
+      "سورة الرعد",
+      "سورة إبراهيم",
+      "سورة الحجر",
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة الكهف",
+      "سورة مريم",
+      "سورة طه",
+      "سورة الأنبياء",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة الشعراء"
+     ]
+    },
+    {
+     "n": 3,
+     "file": "tafsir/tafsir-al-qurtubi/part-03.json",
+     "size_bytes": 12358124,
+     "sha256": "cad6dd076f81de5229f5468873622a1bfd045107c10f1eb671d7c442df22ae53",
+     "items": 1230,
+     "titles": [
+      "سورة النمل",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة الروم",
+      "سورة لقمان",
+      "سورة السجدة",
+      "سورة الأحزاب",
+      "سورة سبأ",
+      "سورة فاطر",
+      "سورة يس",
+      "سورة الصافات",
+      "سورة ص",
+      "سورة الزمر",
+      "سورة غافر",
+      "سورة فصلت",
+      "سورة الشورى",
+      "سورة الزخرف",
+      "سورة الدخان",
+      "سورة الجاثية",
+      "سورة الأحقاف",
+      "سورة محمد",
+      "سورة الفتح",
+      "سورة الحجرات",
+      "سورة ق",
+      "سورة الذاريات",
+      "سورة الطور",
+      "سورة النجم",
+      "سورة القمر",
+      "سورة الرحمن",
+      "سورة الواقعة",
+      "سورة الحديد",
+      "سورة المجادلة",
+      "سورة الحشر",
+      "سورة الممتحنة",
+      "سورة الصف",
+      "سورة الجمعة",
+      "سورة المنافقون",
+      "سورة التغابن",
+      "سورة الطلاق",
+      "سورة التحريم"
+     ]
+    }
+   ],
+   "size_bytes": 36603443,
+   "counts": {
+    "ayahs_covered": 6230,
+    "passages": 3182,
+    "surahs": 114,
+    "empty_skipped": 0
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "الجامع لأحكام القرآن",
+   "size": 36603443,
+   "files": [
+    {
+     "name": "tafsir-al-qurtubi-part-01.json",
+     "path": "tafsir/tafsir-al-qurtubi/part-01.json",
+     "part": 1,
+     "size_bytes": 11948097,
+     "sha256": "cb1aa418cf901bd542ad42a5b11aaf4f9cb527b8be4768665a50308a60d50546",
+     "items": 638
+    },
+    {
+     "name": "tafsir-al-qurtubi-part-02.json",
+     "path": "tafsir/tafsir-al-qurtubi/part-02.json",
+     "part": 2,
+     "size_bytes": 12297222,
+     "sha256": "9135545b95ac9a110d44bc9e5150742c5969f20ea8fd1233a1a43b50b6b14f37",
+     "items": 1314
+    },
+    {
+     "name": "tafsir-al-qurtubi-part-03.json",
+     "path": "tafsir/tafsir-al-qurtubi/part-03.json",
+     "part": 3,
+     "size_bytes": 12358124,
+     "sha256": "cad6dd076f81de5229f5468873622a1bfd045107c10f1eb671d7c442df22ae53",
+     "items": 1230
+    }
+   ],
+   "pack": "tafsir-2.zip"
+  },
+  {
+   "id": "tafsir-al-sadii",
+   "name": "تيسير الكريم الرحمن",
+   "author": "عبد الرحمن بن ناصر السعدي",
+   "kind": "tafsir",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "tafsir/tafsir-al-sadii/part-01.json",
+     "size_bytes": 7424834,
+     "sha256": "83250adf459b1557abc9083d7b219e4c660218f244d1cc6a23538129d2d2c9e5",
+     "items": 2006,
+     "titles": [
+      "سورة الفاتحة",
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة المائدة",
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة يونس",
+      "سورة هود",
+      "سورة يوسف",
+      "سورة الرعد",
+      "سورة إبراهيم",
+      "سورة الحجر",
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة الكهف",
+      "سورة مريم",
+      "سورة طه",
+      "سورة الأنبياء",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة الشعراء",
+      "سورة النمل",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة الروم",
+      "سورة لقمان",
+      "سورة السجدة",
+      "سورة الأحزاب",
+      "سورة سبأ",
+      "سورة فاطر",
+      "سورة يس",
+      "سورة الصافات",
+      "سورة ص",
+      "سورة الزمر",
+      "سورة غافر"
+     ]
+    }
+   ],
+   "size_bytes": 7424834,
+   "counts": {
+    "ayahs_covered": 6236,
+    "passages": 2006,
+    "surahs": 114,
+    "empty_skipped": 0
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "تيسير الكريم الرحمن",
+   "size": 7424834,
+   "files": [
+    {
+     "name": "tafsir-al-sadii.json",
+     "path": "tafsir/tafsir-al-sadii/part-01.json",
+     "part": 1,
+     "size_bytes": 7424834,
+     "sha256": "83250adf459b1557abc9083d7b219e4c660218f244d1cc6a23538129d2d2c9e5",
+     "items": 2006
+    }
+   ],
+   "pack": "tafsir-1.zip"
+  },
+  {
+   "id": "tafsir-al-baghawi",
+   "name": "معالم التنزيل",
+   "author": "البغوي",
+   "kind": "tafsir",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "tafsir/tafsir-al-baghawi/part-01.json",
+     "size_bytes": 12555350,
+     "sha256": "36b583e2763f30b9e72a8facbefd945cb4f0ffb000a9fa5fa26dc36feda14eb3",
+     "items": 1772,
+     "titles": [
+      "سورة الفاتحة",
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة المائدة",
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة يونس",
+      "سورة هود",
+      "سورة يوسف",
+      "سورة الرعد",
+      "سورة إبراهيم",
+      "سورة الحجر",
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة الكهف",
+      "سورة مريم",
+      "سورة طه",
+      "سورة الأنبياء",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة الشعراء",
+      "سورة النمل",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة الروم",
+      "سورة لقمان",
+      "سورة السجدة",
+      "سورة الأحزاب",
+      "سورة سبأ",
+      "سورة فاطر",
+      "سورة يس",
+      "سورة الصافات",
+      "سورة ص"
+     ]
+    },
+    {
+     "n": 2,
+     "file": "tafsir/tafsir-al-baghawi/part-02.json",
+     "size_bytes": 3860109,
+     "sha256": "d98a8f1d1431ab7b2673854d7f4a97197893fc99c06dadc0c976fed2cad56a03",
+     "items": 667,
+     "titles": [
+      "سورة الزمر",
+      "سورة غافر",
+      "سورة فصلت",
+      "سورة الشورى",
+      "سورة الزخرف",
+      "سورة الدخان",
+      "سورة الجاثية",
+      "سورة الأحقاف",
+      "سورة محمد",
+      "سورة الفتح",
+      "سورة الحجرات",
+      "سورة ق",
+      "سورة الذاريات",
+      "سورة الطور",
+      "سورة النجم",
+      "سورة القمر",
+      "سورة الرحمن",
+      "سورة الواقعة",
+      "سورة الحديد",
+      "سورة المجادلة",
+      "سورة الحشر",
+      "سورة الممتحنة",
+      "سورة الصف",
+      "سورة الجمعة",
+      "سورة المنافقون",
+      "سورة التغابن",
+      "سورة الطلاق",
+      "سورة التحريم",
+      "سورة الملك",
+      "سورة القلم",
+      "سورة الحاقة",
+      "سورة المعارج",
+      "سورة نوح",
+      "سورة الجن",
+      "سورة المزمل",
+      "سورة المدثر",
+      "سورة القيامة",
+      "سورة الإنسان",
+      "سورة المرسلات",
+      "سورة النبأ"
+     ]
+    }
+   ],
+   "size_bytes": 16415459,
+   "counts": {
+    "ayahs_covered": 6236,
+    "passages": 2439,
+    "surahs": 114,
+    "empty_skipped": 0
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "معالم التنزيل",
+   "size": 16415459,
+   "files": [
+    {
+     "name": "tafsir-al-baghawi-part-01.json",
+     "path": "tafsir/tafsir-al-baghawi/part-01.json",
+     "part": 1,
+     "size_bytes": 12555350,
+     "sha256": "36b583e2763f30b9e72a8facbefd945cb4f0ffb000a9fa5fa26dc36feda14eb3",
+     "items": 1772
+    },
+    {
+     "name": "tafsir-al-baghawi-part-02.json",
+     "path": "tafsir/tafsir-al-baghawi/part-02.json",
+     "part": 2,
+     "size_bytes": 3860109,
+     "sha256": "d98a8f1d1431ab7b2673854d7f4a97197893fc99c06dadc0c976fed2cad56a03",
+     "items": 667
+    }
+   ],
+   "pack": "tafsir-1.zip"
+  },
+  {
+   "id": "asbab-al-nuzul",
+   "name": "أسباب نزول القرآن",
+   "author": "أبو الحسن الواحدي",
+   "kind": "quran-science",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "quran-science/asbab-al-nuzul/part-01.json",
+     "size_bytes": 1010911,
+     "sha256": "066b28b06bac1e63c70064d58be6899c4ef8edc684c0866dd7d49f1eb56ba004",
+     "items": 447,
+     "titles": [
+      "سورة الفاتحة",
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة المائدة",
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة يونس",
+      "سورة هود",
+      "سورة يوسف",
+      "سورة الرعد",
+      "سورة الحجر",
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة الكهف",
+      "سورة مريم",
+      "سورة طه",
+      "سورة الأنبياء",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة الروم",
+      "سورة لقمان",
+      "سورة السجدة",
+      "سورة الأحزاب",
+      "سورة يس",
+      "سورة ص",
+      "سورة الزمر",
+      "سورة فصلت",
+      "سورة الشورى",
+      "سورة الزخرف",
+      "سورة الدخان",
+      "سورة الجاثية",
+      "سورة الأحقاف",
+      "سورة الفتح"
+     ]
+    }
+   ],
+   "size_bytes": 1010911,
+   "counts": {
+    "ayahs_covered": 564,
+    "passages": 447,
+    "surahs": 82,
+    "empty_skipped": 0
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "أسباب نزول القرآن",
+   "size": 1010911,
+   "files": [
+    {
+     "name": "asbab-al-nuzul.json",
+     "path": "quran-science/asbab-al-nuzul/part-01.json",
+     "part": 1,
+     "size_bytes": 1010911,
+     "sha256": "066b28b06bac1e63c70064d58be6899c4ef8edc684c0866dd7d49f1eb56ba004",
+     "items": 447
+    }
+   ],
+   "pack": "quran-sciences.zip"
+  },
+  {
+   "id": "asbab-al-muharrar",
+   "name": "المحرر في أسباب نزول القرآن",
+   "author": "خالد بن سليمان المزيني",
+   "kind": "quran-science",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "quran-science/asbab-al-muharrar/part-01.json",
+     "size_bytes": 2012701,
+     "sha256": "d402ce06f4fa5c1fdc91c668ceedffd80cbaa67f17ccdcf6e121191f5a426390",
+     "items": 198,
+     "titles": [
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة المائدة",
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة هود",
+      "سورة الرعد",
+      "سورة إبراهيم",
+      "سورة الحجر",
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة الكهف",
+      "سورة مريم",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة الروم",
+      "سورة لقمان",
+      "سورة الأحزاب",
+      "سورة يس",
+      "سورة ص",
+      "سورة الزمر",
+      "سورة فصلت",
+      "سورة الشورى",
+      "سورة الزخرف",
+      "سورة الدخان",
+      "سورة الأحقاف",
+      "سورة الفتح",
+      "سورة الحجرات",
+      "سورة القمر",
+      "سورة الواقعة",
+      "سورة الحديد",
+      "سورة المجادلة",
+      "سورة الحشر"
+     ]
+    }
+   ],
+   "size_bytes": 2012701,
+   "counts": {
+    "ayahs_covered": 198,
+    "passages": 198,
+    "surahs": 59,
+    "empty_skipped": 0
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "المحرر في أسباب نزول القرآن",
+   "size": 2012701,
+   "files": [
+    {
+     "name": "asbab-al-muharrar.json",
+     "path": "quran-science/asbab-al-muharrar/part-01.json",
+     "part": 1,
+     "size_bytes": 2012701,
+     "sha256": "d402ce06f4fa5c1fdc91c668ceedffd80cbaa67f17ccdcf6e121191f5a426390",
+     "items": 198
+    }
+   ],
+   "pack": "quran-sciences.zip"
+  },
+  {
+   "id": "al-naskh-wal-mansukh",
+   "name": "الإيضاح لناسخ القرآن ومنسوخه",
+   "author": "مكي بن أبي طالب",
+   "kind": "quran-science",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "quran-science/al-naskh-wal-mansukh/part-01.json",
+     "size_bytes": 501880,
+     "sha256": "92118795b58f325f3fda07cc78a668310e0c7b5910ac5365d702b9014b5b8bac",
+     "items": 182,
+     "titles": [
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة المائدة",
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة يونس",
+      "سورة هود",
+      "سورة يوسف",
+      "سورة الحجر",
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة مريم",
+      "سورة طه",
+      "سورة الأنبياء",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة الشعراء",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة لقمان",
+      "سورة السجدة",
+      "سورة الأحزاب",
+      "سورة الصافات",
+      "سورة ص",
+      "سورة الزمر",
+      "سورة غافر",
+      "سورة فصلت",
+      "سورة الشورى",
+      "سورة الزخرف",
+      "سورة الجاثية",
+      "سورة الأحقاف",
+      "سورة محمد",
+      "سورة الفتح",
+      "سورة ق",
+      "سورة الذاريات"
+     ]
+    }
+   ],
+   "size_bytes": 501880,
+   "counts": {
+    "ayahs_covered": 182,
+    "passages": 182,
+    "surahs": 52,
+    "empty_skipped": 0
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "الإيضاح لناسخ القرآن ومنسوخه",
+   "size": 501880,
+   "files": [
+    {
+     "name": "al-naskh-wal-mansukh.json",
+     "path": "quran-science/al-naskh-wal-mansukh/part-01.json",
+     "part": 1,
+     "size_bytes": 501880,
+     "sha256": "92118795b58f325f3fda07cc78a668310e0c7b5910ac5365d702b9014b5b8bac",
+     "items": 182
+    }
+   ],
+   "pack": "quran-sciences.zip"
+  },
+  {
+   "id": "irab-al-quran-nahhas",
+   "name": "إعراب القرآن",
+   "author": "أبو جعفر النحاس",
+   "kind": "quran-science",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "quran-science/irab-al-quran-nahhas/part-01.json",
+     "size_bytes": 5401908,
+     "sha256": "2112a20e0772ba569b6e060b023bcbc42f6ea36aa588de7f4e5df9626bee4573",
+     "items": 1344,
+     "titles": [
+      "سورة الفاتحة",
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة المائدة",
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة يونس",
+      "سورة هود",
+      "سورة يوسف",
+      "سورة الرعد",
+      "سورة إبراهيم",
+      "سورة الحجر",
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة الكهف",
+      "سورة مريم",
+      "سورة طه",
+      "سورة الأنبياء",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة الشعراء",
+      "سورة النمل",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة الروم",
+      "سورة لقمان",
+      "سورة السجدة",
+      "سورة الأحزاب",
+      "سورة سبأ",
+      "سورة فاطر",
+      "سورة يس",
+      "سورة الصافات",
+      "سورة ص",
+      "سورة الزمر",
+      "سورة غافر"
+     ]
+    }
+   ],
+   "size_bytes": 5401908,
+   "counts": {
+    "ayahs_covered": 5911,
+    "passages": 1344,
+    "surahs": 114,
+    "empty_skipped": 0
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "إعراب القرآن",
+   "size": 5401908,
+   "files": [
+    {
+     "name": "irab-al-quran-nahhas.json",
+     "path": "quran-science/irab-al-quran-nahhas/part-01.json",
+     "part": 1,
+     "size_bytes": 5401908,
+     "sha256": "2112a20e0772ba569b6e060b023bcbc42f6ea36aa588de7f4e5df9626bee4573",
+     "items": 1344
+    }
+   ],
+   "pack": "quran-sciences.zip"
+  },
+  {
+   "id": "irab-al-quran-duas",
+   "name": "إعراب القرآن (الدعاس)",
+   "author": "مجموعة من المؤلفين",
+   "kind": "quran-science",
+   "priority": false,
+   "parts": [
+    {
+     "n": 1,
+     "file": "quran-science/irab-al-quran-duas/part-01.json",
+     "size_bytes": 6636887,
+     "sha256": "3d7b28532137cf1652bd3bdc64f992e313ac824804e9224b7fc18b5e0c9c630c",
+     "items": 1376,
+     "titles": [
+      "سورة الفاتحة",
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة المائدة",
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة يونس",
+      "سورة هود",
+      "سورة يوسف",
+      "سورة الرعد",
+      "سورة إبراهيم",
+      "سورة الحجر",
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة الكهف",
+      "سورة مريم",
+      "سورة طه",
+      "سورة الأنبياء",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة الشعراء",
+      "سورة النمل",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة الروم",
+      "سورة لقمان",
+      "سورة السجدة",
+      "سورة الأحزاب",
+      "سورة سبأ",
+      "سورة فاطر",
+      "سورة يس",
+      "سورة الصافات",
+      "سورة ص",
+      "سورة الزمر",
+      "سورة غافر"
+     ]
+    }
+   ],
+   "size_bytes": 6636887,
+   "counts": {
+    "ayahs_covered": 6232,
+    "passages": 1376,
+    "surahs": 113,
+    "empty_skipped": 0
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "إعراب القرآن (الدعاس)",
+   "size": 6636887,
+   "files": [
+    {
+     "name": "irab-al-quran-duas.json",
+     "path": "quran-science/irab-al-quran-duas/part-01.json",
+     "part": 1,
+     "size_bytes": 6636887,
+     "sha256": "3d7b28532137cf1652bd3bdc64f992e313ac824804e9224b7fc18b5e0c9c630c",
+     "items": 1376
+    }
+   ],
+   "pack": "quran-sciences.zip"
+  },
+  {
+   "id": "quran-hafs",
+   "name": "القرآن الكريم - رواية حفص عن عاصم",
+   "author": "",
+   "kind": "quran",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "quran/quran-hafs/part-01.json",
+     "size_bytes": 1458600,
+     "sha256": "f38b52f97dc84353ea63c176ce95af23d3461575e2c9a0b05464466573c5e499",
+     "items": 6236,
+     "titles": [
+      "سورة الفاتحة",
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة المائدة",
+      "سورة الأنعام",
+      "سورة الأعراف",
+      "سورة الأنفال",
+      "سورة التوبة",
+      "سورة يونس",
+      "سورة هود",
+      "سورة يوسف",
+      "سورة الرعد",
+      "سورة إبراهيم",
+      "سورة الحجر",
+      "سورة النحل",
+      "سورة الإسراء",
+      "سورة الكهف",
+      "سورة مريم",
+      "سورة طه",
+      "سورة الأنبياء",
+      "سورة الحج",
+      "سورة المؤمنون",
+      "سورة النور",
+      "سورة الفرقان",
+      "سورة الشعراء",
+      "سورة النمل",
+      "سورة القصص",
+      "سورة العنكبوت",
+      "سورة الروم",
+      "سورة لقمان",
+      "سورة السجدة",
+      "سورة الأحزاب",
+      "سورة سبأ",
+      "سورة فاطر",
+      "سورة يس",
+      "سورة الصافات",
+      "سورة ص",
+      "سورة الزمر",
+      "سورة غافر"
+     ]
+    }
+   ],
+   "size_bytes": 1458600,
+   "counts": {
+    "ayahs": 6236,
+    "surahs": 114
+   },
+   "source": {
+    "name": "الموسوعة القرآنية (quranpedia.net)",
+    "url": "https://quranpedia.net/dumps",
+    "license": "مجاني للاستخدام داخل التطبيقات دون شرط نسبة؛ وإعادة النشر كقاعدة بيانات تتطلب ذكر quranpedia.net ورقم الإصدار",
+    "license_url": "https://quranpedia.net/dumps",
+    "version": "2026-12-22",
+    "retrieved_at": "2026-12-24"
+   },
+   "title": "القرآن الكريم - رواية حفص عن عاصم",
+   "size": 1458600,
+   "files": [
+    {
+     "name": "quran-hafs.json",
+     "path": "quran/quran-hafs/part-01.json",
+     "part": 1,
+     "size_bytes": 1458600,
+     "sha256": "f38b52f97dc84353ea63c176ce95af23d3461575e2c9a0b05464466573c5e499",
+     "items": 6236
+    }
+   ],
+   "pack": "quran-hafs.zip"
+  },
+  {
+   "id": "riyad-al-salihin",
+   "name": "رياض الصالحين",
+   "author": "الإمام يحيى بن شرف النووي (ت 676هـ)",
+   "kind": "book",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "books/riyad-al-salihin/part-01.json",
+     "size_bytes": 1140150,
+     "sha256": "10e0d49ee8713c355488cda404213b1b4bff7cd5fed12bd2e47e2108572879a6",
+     "items": 0,
+     "titles": [
+      "مقدمة",
+      "كتاب المأمورات"
+     ]
+    }
+   ],
+   "size_bytes": 1140150,
+   "counts": {
+    "hadiths": 1891,
+    "kitabs": 2,
+    "babs": 324
+   },
+   "source": {
+    "name": "OpenITI RELEASE",
+    "url": "https://github.com/OpenITI/RELEASE",
+    "license": "النصوص التراثية (ما قبل 1900م) ملك عام بحسب سياسة OpenITI",
+    "license_url": "https://openiti.org/docs/Copyright_Questions.html",
+    "version": "RELEASE master",
+    "retrieved_at": "2026-12-24",
+    "path": "data/0676Nawawi/0676Nawawi.RiyadSalihin/0676Nawawi.RiyadSalihin.JK000073-ara2"
+   },
+   "title": "رياض الصالحين",
+   "size": 1140150,
+   "files": [
+    {
+     "name": "riyad-al-salihin.json",
+     "path": "books/riyad-al-salihin/part-01.json",
+     "part": 1,
+     "size_bytes": 1140150,
+     "sha256": "10e0d49ee8713c355488cda404213b1b4bff7cd5fed12bd2e47e2108572879a6",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "shamail-muhammadiyya",
+   "name": "الشمائل المحمدية",
+   "author": "الإمام أبو عيسى الترمذي (ت 279هـ)",
+   "kind": "book",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "books/shamail-muhammadiyya/part-01.json",
+     "size_bytes": 247616,
+     "sha256": "0daab0b23bdbcf2ec80c75bc392a4364e56105ea899c31d709faab128817f398",
+     "items": 0,
+     "titles": [
+      "الشمائل المحمدية"
+     ]
+    }
+   ],
+   "size_bytes": 247616,
+   "counts": {
+    "hadiths": 362,
+    "kitabs": 1,
+    "babs": 56
+   },
+   "source": {
+    "name": "OpenITI RELEASE",
+    "url": "https://github.com/OpenITI/RELEASE",
+    "license": "النصوص التراثية (ما قبل 1900م) ملك عام بحسب سياسة OpenITI",
+    "license_url": "https://openiti.org/docs/Copyright_Questions.html",
+    "version": "RELEASE master",
+    "retrieved_at": "2026-12-24",
+    "path": "data/0279Tirmidhi/0279Tirmidhi.ShamailMuhammadiyya/0279Tirmidhi.ShamailMuhammadiyya.ShamAY0038142-ara1"
+   },
+   "title": "الشمائل المحمدية",
+   "size": 247616,
+   "files": [
+    {
+     "name": "shamail-muhammadiyya.json",
+     "path": "books/shamail-muhammadiyya/part-01.json",
+     "part": 1,
+     "size_bytes": 247616,
+     "sha256": "0daab0b23bdbcf2ec80c75bc392a4364e56105ea899c31d709faab128817f398",
+     "items": 0
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "jamic-al-ulum-wal-hikam",
+   "name": "جامع العلوم والحكم (شرح الأربعين النووية)",
+   "author": "الحافظ ابن رجب الحنبلي (ت 795هـ)",
+   "kind": "book",
+   "priority": true,
+   "parts": [
+    {
+     "n": 1,
+     "file": "books/jamic-al-ulum-wal-hikam/part-01.json",
+     "size_bytes": 1792091,
+     "sha256": "a53429238ae3b4849cfd7624e567b16e8632dc13bc8215ddfa29d3550625efb4",
+     "items": 50,
+     "titles": [
+      "جامع العلوم والحكم"
+     ]
+    }
+   ],
+   "size_bytes": 1792091,
+   "counts": {
+    "hadiths": 50,
+    "kitabs": 1,
+    "babs": 0
+   },
+   "source": {
+    "name": "OpenITI RELEASE",
+    "url": "https://github.com/OpenITI/RELEASE",
+    "license": "النصوص التراثية (ما قبل 1900م) ملك عام بحسب سياسة OpenITI",
+    "license_url": "https://openiti.org/docs/Copyright_Questions.html",
+    "version": "RELEASE master",
+    "retrieved_at": "2026-12-24",
+    "path": "data/0795IbnRajabHanbali/0795IbnRajabHanbali.JamicCulumWaHikam/0795IbnRajabHanbali.JamicCulumWaHikam.Shamela0004268-ara1"
+   },
+   "title": "جامع العلوم والحكم (شرح الأربعين النووية)",
+   "size": 1792091,
+   "files": [
+    {
+     "name": "jamic-al-ulum-wal-hikam.json",
+     "path": "books/jamic-al-ulum-wal-hikam/part-01.json",
+     "part": 1,
+     "size_bytes": 1792091,
+     "sha256": "a53429238ae3b4849cfd7624e567b16e8632dc13bc8215ddfa29d3550625efb4",
+     "items": 50
+    }
+   ],
+   "pack": "hadith-extra-2.zip"
+  },
+  {
+   "id": "makkah_fajr",
+   "name": "أذان الفجر - الحرم المكي",
+   "title": "أذان الفجر - الحرم المكي",
+   "author": "",
+   "kind": "audio",
+   "group": "adhan",
+   "pack": null,
+   "size_bytes": 1284792,
+   "files": [
+    {
+     "name": "adhan_makkah_fajr.mp3",
+     "size_bytes": 1284792,
+     "sha256": null
+    }
+   ]
+  },
+  {
+   "id": "madinah_quba",
+   "name": "أذان مسجد قباء - المدينة المنورة",
+   "title": "أذان مسجد قباء - المدينة المنورة",
+   "author": "",
+   "kind": "audio",
+   "group": "adhan",
+   "pack": null,
+   "size_bytes": 1256670,
+   "files": [
+    {
+     "name": "adhan_madinah_quba.mp3",
+     "size_bytes": 1256670,
+     "sha256": null
+    }
+   ]
+  },
+  {
+   "id": "aqsa",
+   "name": "أذان المسجد الأقصى",
+   "title": "أذان المسجد الأقصى",
+   "author": "",
+   "kind": "audio",
+   "group": "adhan",
+   "pack": null,
+   "size_bytes": 1361098,
+   "files": [
+    {
+     "name": "adhan_aqsa.mp3",
+     "size_bytes": 1361098,
+     "sha256": null
+    }
+   ]
+  },
+  {
+   "id": "egypt_cairo",
+   "name": "أذان مصري - القاهرة",
+   "title": "أذان مصري - القاهرة",
+   "author": "",
+   "kind": "audio",
+   "group": "adhan",
+   "pack": null,
+   "size_bytes": 1204692,
+   "files": [
+    {
+     "name": "adhan_egypt_cairo.mp3",
+     "size_bytes": 1204692,
+     "sha256": null
+    }
+   ]
+  },
+  {
+   "id": "egypt_fajr",
+   "name": "أذان الفجر المصري - القاهرة",
+   "title": "أذان الفجر المصري - القاهرة",
+   "author": "",
+   "kind": "audio",
+   "group": "adhan",
+   "pack": null,
+   "size_bytes": 1480548,
+   "files": [
+    {
+     "name": "adhan_egypt_fajr.mp3",
+     "size_bytes": 1480548,
+     "sha256": null
+    }
+   ]
+  },
+  {
+   "id": "kuwait_fajr",
+   "name": "أذان الفجر - مشاري العفاسي",
+   "title": "أذان الفجر - مشاري العفاسي",
+   "author": "",
+   "kind": "audio",
+   "group": "adhan",
+   "pack": null,
+   "size_bytes": 1128453,
+   "files": [
+    {
+     "name": "adhan_kuwait_fajr.mp3",
+     "size_bytes": 1128453,
+     "sha256": null
+    }
+   ]
+  },
+  {
+   "id": "bosnia",
+   "name": "أذان البوسنة",
+   "title": "أذان البوسنة",
+   "author": "",
+   "kind": "audio",
+   "group": "adhan",
+   "pack": null,
+   "size_bytes": 1407093,
+   "files": [
+    {
+     "name": "adhan_bosnia.mp3",
+     "size_bytes": 1407093,
+     "sha256": null
+    }
+   ]
+  }
+ ],
+ "packs": [
+  {
+   "pack": "hadith-core.zip",
+   "bytes": 10368576,
+   "files": 12,
+   "books": 9,
+   "sha256": "69edb6b2df14f7ecb7014b0b0eb5b2b7150f2668014202e7573cd3c07d149e5f",
+   "uncompressed": 80147986
+  },
+  {
+   "pack": "hadith-extra-1.zip",
+   "bytes": 13484610,
+   "files": 14,
+   "books": 10,
+   "sha256": "0c31a90b6ea5fc9f77e8604970a66dee5f3adb52653a125ae6c966f314d20e54",
+   "uncompressed": 106362728
+  },
+  {
+   "pack": "hadith-extra-2.zip",
+   "bytes": 13491089,
+   "files": 18,
+   "books": 13,
+   "sha256": "1250487f792a02079dd058e3d5167620daf3c0d3ab8a7e6c4cbceef68b58746d",
+   "uncompressed": 103762285
+  },
+  {
+   "pack": "tafsir-1.zip",
+   "bytes": 13975683,
+   "files": 7,
+   "books": 3,
+   "sha256": "ee53b8d179d509bc825155b708c45ee44409bde2b89aa67450ea4f4b5168ebba",
+   "uncompressed": 62500360
+  },
+  {
+   "pack": "tafsir-2.zip",
+   "bytes": 13708794,
+   "files": 6,
+   "books": 2,
+   "sha256": "8cc7fc6044347b6888105dad3953641c935f3053d931ae6d7fe743ca2f4ac467",
+   "uncompressed": 62713716
+  },
+  {
+   "pack": "quran-sciences.zip",
+   "bytes": 3211162,
+   "files": 5,
+   "books": 5,
+   "sha256": "79315b164a3579ff63d8734088662ac2a3c2624c28820dd4bf346dfa72541548",
+   "uncompressed": 15564287
+  },
+  {
+   "pack": "quran-hafs.zip",
+   "bytes": 289479,
+   "files": 1,
+   "books": 1,
+   "sha256": "78e6800ee5286b48b14476ef37e9ea5c78a3d8e9b1bc2ea3ffe74a455ef85e72",
+   "uncompressed": 1458600
+  }
+ ],
+ "pack_notes": {
+  "flat": "كل الملفات جوّا الحزم بأسمائها المسطّحة بدون مجلدات أب",
+  "naming": "كتاب من جزء واحد: <id>.json — كتاب من أجزاء: <id>-part-NN.json",
+  "split": "hadith-extra وtafsir مقسومان على حدود كتب كاملة، كل حزمة تحت ١٥ ميجا",
+  "books_pack": "books.zip (العقيدة/الفقه/السيرة/اللغة/التاريخ) لسه فاضي: مفيش كتب من النوع ده في الدفعة الحالية",
+  "audio": "ملفات صوت الأذان مش في حزم: كل ملف لوحده تحت lib/ على نفس الموقع"
+ },
+ "adhan": {
+  "base": "lib/",
+  "count": 7,
+  "bytes": 9123346
+ }
+}
